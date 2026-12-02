@@ -123,6 +123,8 @@ A hidden lab for developers who enjoy thinking in systems. Explore the scenarios
 
 Interested in mobile architecture, developer tools, open source or community collaborations?
 
+Found a broken link, accessibility issue or unexpected behavior in GIAN OS? [Report an issue](https://github.com/GianSandoval5/GianSandoval5/issues/new) with the affected page and steps to reproduce.
+
 [Portfolio](https://giansandoval.com) · [LinkedIn](https://linkedin.com/in/giansandoval) · [Email](mailto:giansando2022@gmail.com)
 
 ---
