@@ -1,0 +1,41 @@
+name: GIAN OS | Deploy Developer Experience
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["GIAN OS | Profile engine"]
+    types: [completed]
+    branches: [master]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: gian-os-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.event != 'pull_request' && github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Validate web
+        run: |
+          node --check web/app.js
+          node web/test.mjs
+      - uses: actions/configure-pages@v5
+      - name: Stage public web files
+        run: |
+          mkdir -p _site
+          cp web/index.html web/styles.css web/app.js web/core.js web/data.json _site/
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

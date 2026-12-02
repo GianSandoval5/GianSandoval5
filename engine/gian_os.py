@@ -11,6 +11,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 from functools import lru_cache
 import evolution
+import web_snapshot
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets" / "gian-os"
@@ -166,6 +167,7 @@ def validate():
         ET.fromstring(svg)
     assert "MERGED" in mission([])
     evolution.validate(frame,text,rect)
+    web_snapshot.validate()
     print("SVG validation and offline render checks passed")
 
 def main():
@@ -174,10 +176,12 @@ def main():
         return
     failures=[]
     prs=lru_cache(maxsize=1)(public_prs)
+    weeks=lru_cache(maxsize=1)(calendar)
+    registry=lru_cache(maxsize=1)(package_data)
     for name,generate in [
         ("mission-control.svg",lambda:mission(prs())),
-        ("contribution-city.svg",lambda:city(calendar())),
-        ("package-lab.svg",lambda:packages(package_data())),
+        ("contribution-city.svg",lambda:city(weeks())),
+        ("package-lab.svg",lambda:packages(registry())),
     ] + evolution.modules(request,USER,prs,frame,text,rect):
         try:
             write(name,generate())
@@ -186,6 +190,12 @@ def main():
             # Never replace last known data with a fabricated zero or disclose tokens.
             print("Retained previous asset:",name,type(error).__name__)
             failures.append(name)
+    failures.extend(web_snapshot.snapshot(ROOT / "web" / "data.json", {
+        "projects":lambda:web_snapshot.project_rows(evolution.public_repos(request,USER)),
+        "pull_requests":lambda:web_snapshot.pr_rows(prs(),USER),
+        "days":lambda:web_snapshot.day_rows(weeks()),
+        "packages":lambda:web_snapshot.package_rows(registry()),
+    },USER))
     if failures:
         print("Unavailable sources:",", ".join(failures))
         sys.exit(2)
