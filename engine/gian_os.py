@@ -9,6 +9,8 @@ import sys
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from functools import lru_cache
+import evolution
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / "assets" / "gian-os"
@@ -163,6 +165,7 @@ def validate():
     for svg in (mission([]),city([{"contributionDays":[{"date":"2026-01-01","contributionCount":3}]}]),packages([("npm","test","fixture","1.0.0")])):
         ET.fromstring(svg)
     assert "MERGED" in mission([])
+    evolution.validate(frame,text,rect)
     print("SVG validation and offline render checks passed")
 
 def main():
@@ -170,11 +173,12 @@ def main():
     if "--check" in sys.argv:
         return
     failures=[]
+    prs=lru_cache(maxsize=1)(public_prs)
     for name,generate in [
-        ("mission-control.svg",lambda:mission(public_prs())),
+        ("mission-control.svg",lambda:mission(prs())),
         ("contribution-city.svg",lambda:city(calendar())),
         ("package-lab.svg",lambda:packages(package_data())),
-    ]:
+    ] + evolution.modules(request,USER,prs,frame,text,rect):
         try:
             write(name,generate())
             print("Updated",name)
