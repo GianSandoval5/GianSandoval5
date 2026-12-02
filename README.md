@@ -10,10 +10,16 @@
   <a href="mailto:giansando2022@gmail.com">Email</a> ·
   <a href="https://github.com/GianSandoval5?tab=followers">Follow</a>
   <br>
-  <sub>GIAN OS 2.0 / EVOLUTION · An evolving engineering portfolio</sub>
+  <sub>GIAN OS 3.0 / DEVELOPER EXPERIENCE · An interactive engineering portfolio</sub>
 </div>
 
 ---
+
+### / system.launch
+
+[**Launch GIAN OS 3.0 — Developer Experience**](https://giansandoval5.github.io/GianSandoval5/)
+
+Explore the interactive terminal, public project universe, contribution city, mobile architecture explorer, developer missions and local profile assistant. The web experience is deployed via GitHub Pages; [source and deployment notes](web/README.md) are available here.
 
 ### / system.identity
 
@@ -124,11 +130,11 @@ Interested in mobile architecture, developer tools, open source or community col
 <details>
 <summary>Behind the system / Developer notes</summary>
 
-GIAN OS 2.0 is built with custom SVG, Python and GitHub Actions. Its visuals are stored in this repository, with a scheduled daily refresh of public pull request metrics, package registry versions, project statistics, external PR activity and GitHub’s contribution calendar.
+GIAN OS 3.0 is built with custom SVG, Python and GitHub Actions. Its visuals are stored in this repository, with a scheduled daily refresh of public pull request metrics, package registry versions, project statistics, external PR activity and GitHub’s contribution calendar.
 
 The calendar can include anonymous contribution counts depending on GitHub settings; private repository names, code and issue content are never published by the engine. If a source fails, the last successful visualization is retained.
 
-GitHub renders this as Markdown and images, not a JavaScript application. Animated SVG effects have a static fallback.
+GitHub renders the profile as Markdown and images. The standalone web experience runs native JavaScript on GitHub Pages, with a public JSON snapshot and no backend or exposed credentials. Animated SVG effects have a static fallback.
 
 [Profile engine](engine/gian_os.py) · [Refresh workflow](.github/workflows/gian-os.yml) · [Design assets](assets/gian-os/)
 
