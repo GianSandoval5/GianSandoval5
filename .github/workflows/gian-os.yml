@@ -1,0 +1,55 @@
+name: GIAN OS | Profile engine
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - 'engine/**'
+      - '.github/workflows/gian-os.yml'
+      - 'README.md'
+  schedule:
+    - cron: '23 11 * * *'
+  pull_request:
+    paths:
+      - 'engine/**'
+      - 'assets/gian-os/**'
+      - '.github/workflows/gian-os.yml'
+      - 'README.md'
+permissions:
+  contents: read
+concurrency:
+  group: gian-os-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SVG and renderers
+        run: python3 engine/gian_os.py --check
+  update:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh public engineering signals
+        id: refresh
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 engine/gian_os.py
+      - name: Publish changed assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/gian-os/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): refresh public engineering signals"
+            git push
+          fi
+      - name: Report unavailable data sources
+        if: steps.refresh.outcome == 'failure'
+        run: exit 1
