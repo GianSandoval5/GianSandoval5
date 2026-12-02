@@ -134,8 +134,8 @@ def package_data():
         except Exception:
             failures+=1
             rows.append((registry,name,focus,"unavailable"))
-    if failures:
-        raise RuntimeError("One or more package registry requests failed")
+    if failures == len(PACKAGES):
+        raise RuntimeError("All package registry requests failed")
     return rows
 
 def packages(rows):
@@ -147,7 +147,7 @@ def packages(rows):
         body+=text(x+13,y+20,registry.upper(),11,"#7dd3fc",weight="bold")
         body+=text(x+13,y+42,name,15,"#f1f5f9",weight="bold")
         body+=text(x+13,y+63,focus,12,"#9fb5d0")
-        body+=text(x+452,y+20,"v"+version,12,"#2dd4bf","end")
+        body+=text(x+452,y+20,("v"+version) if version!="unavailable" else "unavailable",12,"#2dd4bf" if version!="unavailable" else "#9fb5d0","end")
     return frame("04 / PACKAGE LAB","REGISTRY RELEASES",343,body)
 
 def write(name,svg):
