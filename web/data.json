@@ -1,1 +1,2372 @@
-{"unavailable_sources":["projects","pull_requests","days","packages"]}
+{
+  "projects": [
+    {
+      "name": "GianSandoval5",
+      "description": "",
+      "language": "Python",
+      "stars": 2,
+      "updated": "2026-12-02T04:52:15Z",
+      "url": "https://github.com/GianSandoval5/GianSandoval5"
+    },
+    {
+      "name": "flutter-ensayo-seguro",
+      "description": "Bitácora privada para planificar, practicar y evaluar simulacros familiares con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-12-01T13:59:31Z",
+      "url": "https://github.com/GianSandoval5/flutter-ensayo-seguro"
+    },
+    {
+      "name": "react-native-antes-de-reemplazar",
+      "description": "Diario local para documentar intentos de reparación y decisiones con Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-11-30T14:17:02Z",
+      "url": "https://github.com/GianSandoval5/react-native-antes-de-reemplazar"
+    },
+    {
+      "name": "flutter-despensa-a-tiempo",
+      "description": "Planificador local para aprovechar alimentos con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-11-29T14:29:21Z",
+      "url": "https://github.com/GianSandoval5/flutter-despensa-a-tiempo"
+    },
+    {
+      "name": "react-native-acuerdo-breve",
+      "description": "Facilitador de reuniones con agenda, decisiones y acciones usando Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-11-28T14:29:26Z",
+      "url": "https://github.com/GianSandoval5/react-native-acuerdo-breve"
+    },
+    {
+      "name": "flutter-huerto-en-calma",
+      "description": "Organizador de cuidados de plantas con observación de humedad, Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-11-27T13:47:58Z",
+      "url": "https://github.com/GianSandoval5/flutter-huerto-en-calma"
+    },
+    {
+      "name": "react-native-rodada-lista",
+      "description": "Asistente de chequeo y mantenimiento de bicicletas con React Native Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-11-26T13:23:46Z",
+      "url": "https://github.com/GianSandoval5/react-native-rodada-lista"
+    },
+    {
+      "name": "flutter-maleta-clara",
+      "description": "Planificador de equipaje por peso, prioridad y comprobaciones con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-11-25T14:28:16Z",
+      "url": "https://github.com/GianSandoval5/flutter-maleta-clara"
+    },
+    {
+      "name": "movie_app",
+      "description": "Este es un proyecto hecho con Flutter de una apps de peliculas para el RETO CODE WARRIORS del canal de DIEGO VELASQUEZ https://www.youtube.com/watch?v=f7tO38x6Tkw&t=860s  Es un proyecto abierto y funcional, para usarlo tienen que conectarlo a su cuenta de Firebase",
+      "language": "Dart",
+      "stars": 27,
+      "updated": "2025-06-26T04:05:36Z",
+      "url": "https://github.com/GianSandoval5/movie_app"
+    },
+    {
+      "name": "react-native-pulso-respaldo",
+      "description": "Planificador doméstico de respaldo energético con simulacros, React Native Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-11-24T14:10:41Z",
+      "url": "https://github.com/GianSandoval5/react-native-pulso-respaldo"
+    },
+    {
+      "name": "flutter-minuto-de-escena",
+      "description": "Cuaderno de ensayo para ponentes con guiones por bloques, cronómetro e historial en MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-11-24T02:46:03Z",
+      "url": "https://github.com/GianSandoval5/flutter-minuto-de-escena"
+    },
+    {
+      "name": "flutter-presta-cerca",
+      "description": "Inventario y préstamos de objetos compartidos con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-11-21T14:57:00Z",
+      "url": "https://github.com/GianSandoval5/flutter-presta-cerca"
+    },
+    {
+      "name": "react-native-turno-solidario",
+      "description": "Coordinación de turnos comunitarios y voluntariado con React Native y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-22T13:35:27Z",
+      "url": "https://github.com/GianSandoval5/react-native-turno-solidario"
+    },
+    {
+      "name": "recetas_app",
+      "description": "recetas app v 3.0 en flutter",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2022-07-03T23:13:32Z",
+      "url": "https://github.com/GianSandoval5/recetas_app"
+    },
+    {
+      "name": "carousel_slider",
+      "description": "carousel slider y navegación hacia nuevas pantallas",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2022-08-11T01:38:28Z",
+      "url": "https://github.com/GianSandoval5/carousel_slider"
+    },
+    {
+      "name": "onboardPageView",
+      "description": "onboard",
+      "language": "C++",
+      "stars": 3,
+      "updated": "2022-10-07T18:00:50Z",
+      "url": "https://github.com/GianSandoval5/onboardPageView"
+    },
+    {
+      "name": "splashscreen5",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-07-09T00:28:25Z",
+      "url": "https://github.com/GianSandoval5/splashscreen5"
+    },
+    {
+      "name": "widget_TabBar",
+      "description": "Widget TabBar Flutter",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-02-11T16:47:04Z",
+      "url": "https://github.com/GianSandoval5/widget_TabBar"
+    },
+    {
+      "name": "kids_app",
+      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-10-14T02:31:28Z",
+      "url": "https://github.com/GianSandoval5/kids_app"
+    },
+    {
+      "name": "cached_video_preview",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2024-02-14T03:04:44Z",
+      "url": "https://github.com/GianSandoval5/cached_video_preview"
+    },
+    {
+      "name": "ClimApp",
+      "description": "ClimApp es un nuevo proyecto de Flutter. Esta aplicación te permite conocer el clima actual y las predicciones para los próximos días en tu ubicación actual o en cualquier ciudad del mundo.",
+      "language": "Dart",
+      "stars": 2,
+      "updated": "2024-04-16T20:53:41Z",
+      "url": "https://github.com/GianSandoval5/ClimApp"
+    },
+    {
+      "name": "buddy_guardian",
+      "description": "Este es un proyecto de un Juego hecho con flutter para participar en el Google Gamers Challenge",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2024-07-31T21:01:31Z",
+      "url": "https://github.com/GianSandoval5/buddy_guardian"
+    },
+    {
+      "name": "online_store",
+      "description": "",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2024-08-16T18:44:44Z",
+      "url": "https://github.com/GianSandoval5/online_store"
+    },
+    {
+      "name": "flutter_code_challenge",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2024-10-15T18:42:21Z",
+      "url": "https://github.com/GianSandoval5/flutter_code_challenge"
+    },
+    {
+      "name": "desafio_codeplex",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2024-10-16T22:51:01Z",
+      "url": "https://github.com/GianSandoval5/desafio_codeplex"
+    },
+    {
+      "name": "web_responsive",
+      "description": "",
+      "language": "Dart",
+      "stars": 2,
+      "updated": "2024-11-04T21:57:53Z",
+      "url": "https://github.com/GianSandoval5/web_responsive"
+    },
+    {
+      "name": "FestiDeal",
+      "description": "Aplicación que usa Remote Config de Firebase para actualizar el contenido sin necesidad de compilar",
+      "language": "",
+      "stars": 1,
+      "updated": "2024-11-23T21:10:02Z",
+      "url": "https://github.com/GianSandoval5/FestiDeal"
+    },
+    {
+      "name": "rick_and_morty_app",
+      "description": "Una aplicación de Flutter que muestra información sobre los personajes y episodios de la famosa serie de televisión *Rick and Morty*. Esta aplicación utiliza la API GraphQL de *Rick and Morty* para obtener los datos de los personajes y episodios, y los presenta de forma interactiva.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-01-05T03:11:19Z",
+      "url": "https://github.com/GianSandoval5/rick_and_morty_app"
+    },
+    {
+      "name": "medicine_app",
+      "description": "Esta es una aplicación móvil desarrollada con Flutter que permite gestionar y visualizar información sobre médicos y categorías de especialidades médicas. El proyecto hace uso de datos en formato JSON que se cargan desde archivos locales y se presentan de forma dinámica en la interfaz.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-01-06T00:28:27Z",
+      "url": "https://github.com/GianSandoval5/medicine_app"
+    },
+    {
+      "name": "calculadora_windows",
+      "description": "Una calculadora moderna y funcional desarrollada en Flutter para Windows con soporte para modo claro y oscuro.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-06-27T18:58:01Z",
+      "url": "https://github.com/GianSandoval5/calculadora_windows"
+    },
+    {
+      "name": "calculadora_cientifica",
+      "description": "Una calculadora científica completa desarrollada en Flutter con modo claro/oscuro y diseño moderno.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-06-27T19:16:23Z",
+      "url": "https://github.com/GianSandoval5/calculadora_cientifica"
+    },
+    {
+      "name": "share_image_whatsapp",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-02T15:46:08Z",
+      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
+    },
+    {
+      "name": "flimer_plus",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-07-02T07:28:40Z",
+      "url": "https://github.com/GianSandoval5/flimer_plus"
+    },
+    {
+      "name": "notas_app",
+      "description": "Una aplicación de notas offline con persistencia de datos así elimines la app mientras mantengas la base de datos instalada en el teléfono ",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-11T00:25:19Z",
+      "url": "https://github.com/GianSandoval5/notas_app"
+    },
+    {
+      "name": "adopta_mascota_VB",
+      "description": "App para ver mascotas y adoptarlas, llama a una api, la función adoptarla implementa todo aquel que la descarga",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-16T05:35:41Z",
+      "url": "https://github.com/GianSandoval5/adopta_mascota_VB"
+    },
+    {
+      "name": "biblioteca_java_maven",
+      "description": "Aplicación de consola en Java para la gestión de una biblioteca.",
+      "language": "Java",
+      "stars": 1,
+      "updated": "2025-07-19T02:12:58Z",
+      "url": "https://github.com/GianSandoval5/biblioteca_java_maven"
+    },
+    {
+      "name": "cocktail_app",
+      "description": "🍹 ¡Salud! Disfruta explorando el mundo de los cócteles 🍹",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-08-02T23:04:52Z",
+      "url": "https://github.com/GianSandoval5/cocktail_app"
+    },
+    {
+      "name": "hola_mundo",
+      "description": "",
+      "language": "C++",
+      "stars": 2,
+      "updated": "2025-08-30T03:05:46Z",
+      "url": "https://github.com/GianSandoval5/hola_mundo"
+    },
+    {
+      "name": "flutter_animated_bubble_background",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-09-02T03:13:44Z",
+      "url": "https://github.com/GianSandoval5/flutter_animated_bubble_background"
+    },
+    {
+      "name": "arbol_de_widgets",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-09-16T16:48:12Z",
+      "url": "https://github.com/GianSandoval5/arbol_de_widgets"
+    },
+    {
+      "name": "notas_ai",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-09-26T14:36:46Z",
+      "url": "https://github.com/GianSandoval5/notas_ai"
+    },
+    {
+      "name": "recetas_app_2025",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-10-01T19:00:32Z",
+      "url": "https://github.com/GianSandoval5/recetas_app_2025"
+    },
+    {
+      "name": "alta_cocina",
+      "description": "Experiencia gastronómica en 3D",
+      "language": "HTML",
+      "stars": 1,
+      "updated": "2025-10-18T06:39:13Z",
+      "url": "https://github.com/GianSandoval5/alta_cocina"
+    },
+    {
+      "name": "spotify_app",
+      "description": "",
+      "language": "HTML",
+      "stars": 3,
+      "updated": "2025-10-02T00:53:03Z",
+      "url": "https://github.com/GianSandoval5/spotify_app"
+    },
+    {
+      "name": "api_store",
+      "description": "API Store es una aplicación móvil desarrollada en Flutter que permite gestionar una lista de productos obtenidos desde la API pública de FakeStore. Los usuarios pueden navegar por productos, guardarlos con nombres personalizados, y administrar su colección personal.",
+      "language": "Dart",
+      "stars": 4,
+      "updated": "2025-11-03T16:17:44Z",
+      "url": "https://github.com/GianSandoval5/api_store"
+    },
+    {
+      "name": "crypto_app",
+      "description": "Una aplicación Flutter moderna para rastrear precios de criptomonedas en tiempo real usando la API de Ninjas.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-11-11T20:05:21Z",
+      "url": "https://github.com/GianSandoval5/crypto_app"
+    },
+    {
+      "name": "recipes_app_react_native",
+      "description": "Una aplicación móvil y web moderna para descubrir recetas de cocina increíbles de todo el mundo, construida con React Native, Expo y TypeScript.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2025-11-10T17:06:45Z",
+      "url": "https://github.com/GianSandoval5/recipes_app_react_native"
+    },
+    {
+      "name": "nutricion_app",
+      "description": "Una aplicación React Native moderna para buscar información nutricional de alimentos usando la API de Nutrition Ninjas.",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated": "2025-11-14T14:32:52Z",
+      "url": "https://github.com/GianSandoval5/nutricion_app"
+    },
+    {
+      "name": "animals_app",
+      "description": "",
+      "language": "",
+      "stars": 1,
+      "updated": "2025-11-14T14:51:42Z",
+      "url": "https://github.com/GianSandoval5/animals_app"
+    },
+    {
+      "name": "cocina_deliciosa",
+      "description": "🍽️ Aplicación web moderna de recetas de cocina con React, diseño responsivo y arquitectura escalable. Explora categorías, busca recetas y descubre nuevos sabores con una interfaz elegante y profesional.",
+      "language": "JavaScript",
+      "stars": 1,
+      "updated": "2025-11-17T21:22:30Z",
+      "url": "https://github.com/GianSandoval5/cocina_deliciosa"
+    },
+    {
+      "name": "aula_virtual",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-11-29T19:34:38Z",
+      "url": "https://github.com/GianSandoval5/aula_virtual"
+    },
+    {
+      "name": "navidad_app",
+      "description": "Una aplicación móvil completa desarrollada con React Native y Expo que ofrece una experiencia navideña inmersiva con juegos, sistema de logros, calendario de adviento y mucho más.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2025-12-21T06:57:51Z",
+      "url": "https://github.com/GianSandoval5/navidad_app"
+    },
+    {
+      "name": "react-native-custom-keyboard-pro",
+      "description": "Un teclado en la aplicación totalmente personalizable para React Native con animaciones suaves, múltiples diseños y una API limpia inspirada en Flutter.",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated": "2026-01-04T20:56:28Z",
+      "url": "https://github.com/GianSandoval5/react-native-custom-keyboard-pro"
+    },
+    {
+      "name": "react-native-sliver",
+      "description": "Sliver-based scroll composition for React Native (inspired by Flutter)",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated": "2026-01-10T06:07:25Z",
+      "url": "https://github.com/GianSandoval5/react-native-sliver"
+    },
+    {
+      "name": "modal_date_picker",
+      "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2026-02-08T18:32:59Z",
+      "url": "https://github.com/GianSandoval5/modal_date_picker"
+    },
+    {
+      "name": "restaurant_app",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-02-25T01:57:14Z",
+      "url": "https://github.com/GianSandoval5/restaurant_app"
+    },
+    {
+      "name": "screaming_architecture",
+      "description": "Screaming Architecture es un package de Dart/Flutter que te ayuda a estructurar tu proyecto siguiendo el patrón de Arquitectura que Grita (Screaming Architecture), donde la estructura de carpetas comunica claramente el dominio de negocio y las características de tu aplicación.",
+      "language": "Dart",
+      "stars": 2,
+      "updated": "2026-03-30T17:09:14Z",
+      "url": "https://github.com/GianSandoval5/screaming_architecture"
+    },
+    {
+      "name": "Sprint_Board",
+      "description": "SprintBoard is a Flutter mobile copilot for hackathon teams using Backboard as the orchestration layer. It turns one messy sprint into five coordinated lanes: `Idea`, `Frontend`, `Backend`, `README`, and `Demo`.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-04-18T05:20:11Z",
+      "url": "https://github.com/GianSandoval5/Sprint_Board"
+    },
+    {
+      "name": "CommunityOps-Agent",
+      "description": "AI-powered event operations assistant for tech communities, built for the Google Cloud Agent Builder + Gemini hackathon and the MongoDB partner track.  CommunityOps Agent helps organizers plan meetups, coordinate speakers, manage sponsors, create tasks, detect risks, draft communications.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-05-18T07:51:17Z",
+      "url": "https://github.com/GianSandoval5/CommunityOps-Agent"
+    },
+    {
+      "name": "flutter_enterprise_architecture",
+      "description": "A production-ready Flutter architecture starter for enterprise mobile applications using Clean Architecture, modular features, dependency injection, API contracts, testing and CI/CD.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-05-19T01:59:50Z",
+      "url": "https://github.com/GianSandoval5/flutter_enterprise_architecture"
+    },
+    {
+      "name": "react-native-enterprise-starter",
+      "description": "Enterprise-ready React Native starter kit built with TypeScript, Clean Architecture, reusable components, API contracts, centralized error handling, testing and CI/CD.",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated": "2026-05-19T02:50:31Z",
+      "url": "https://github.com/GianSandoval5/react-native-enterprise-starter"
+    },
+    {
+      "name": "mobile_microapps_architecture",
+      "description": "A mobile microapps architecture reference built with Flutter, showing how to structure large-scale apps using independent modules, shared packages and clean boundaries.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-05-19T03:18:37Z",
+      "url": "https://github.com/GianSandoval5/mobile_microapps_architecture"
+    },
+    {
+      "name": "mobile_api_contract_validator",
+      "description": "A CLI tool for mobile teams to validate REST API contracts, detect breaking changes and generate integration reports for Flutter and React Native applications.",
+      "language": "JavaScript",
+      "stars": 1,
+      "updated": "2026-05-19T03:31:14Z",
+      "url": "https://github.com/GianSandoval5/mobile_api_contract_validator"
+    },
+    {
+      "name": "flutter_firebase_mobility_kit",
+      "description": "A Flutter + Firebase starter kit for realtime mobility apps including live tracking, ride states, authentication, background services and push notifications.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-05-19T03:42:41Z",
+      "url": "https://github.com/GianSandoval5/flutter_firebase_mobility_kit"
+    },
+    {
+      "name": "flutter_banking_architecture_kit",
+      "description": "A Flutter banking app reference architecture with transaction flows, reusable components, clean layers, API mocks, error handling and testing.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-05-19T04:19:47Z",
+      "url": "https://github.com/GianSandoval5/flutter_banking_architecture_kit"
+    },
+    {
+      "name": "clean-arch",
+      "description": "Small TypeScript primitives for building applications with Clean Architecture, basic DDD patterns and scalable boundaries across TypeScript, React Native, React, Node.js and frontend projects.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-23T17:50:22Z",
+      "url": "https://github.com/GianSandoval5/clean-arch"
+    },
+    {
+      "name": "screaming-arch",
+      "description": "A TypeScript CLI to generate feature-first project structures inspired by Screaming Architecture and Clean Architecture.  The goal is simple: your project structure should scream the business domain first, not the framework.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-23T18:19:56Z",
+      "url": "https://github.com/GianSandoval5/screaming-arch"
+    },
+    {
+      "name": "io-card-platform",
+      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-28T16:53:55Z",
+      "url": "https://github.com/GianSandoval5/io-card-platform"
+    },
+    {
+      "name": "mundialito",
+      "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-06-07T06:03:46Z",
+      "url": "https://github.com/GianSandoval5/mundialito"
+    },
+    {
+      "name": "communityops-anna-app",
+      "description": "AI-powered event operations assistant for technology communities, built as an Anna App with Executa tooling. Generates execution plans, checklists, communications, risk assessments, and readiness scoring for meetups, conferences, and developer communities.",
+      "language": "HTML",
+      "stars": 1,
+      "updated": "2026-06-22T17:50:44Z",
+      "url": "https://github.com/GianSandoval5/communityops-anna-app"
+    },
+    {
+      "name": "Flutter-Supabase-Tasks-Demo",
+      "description": "Proyecto de ejemplo para una charla práctica de Flutter + Supabase. La demo muestra un flujo completo con autenticación, PostgreSQL, Row Level Security, CRUD de tareas y Realtime.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-06-27T01:11:21Z",
+      "url": "https://github.com/GianSandoval5/Flutter-Supabase-Tasks-Demo"
+    },
+    {
+      "name": "portafolio_plantilla",
+      "description": "Una plantilla responsive y fácil de editar para el workshop. Funciona en web, Android, iOS y escritorio con una sola base de código.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-07-20T02:30:21Z",
+      "url": "https://github.com/GianSandoval5/portafolio_plantilla"
+    },
+    {
+      "name": "curved_sidebar_navigation",
+      "description": "A reusable Flutter sidebar with an animated curved opening around the selected destination.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-08-06T18:10:14Z",
+      "url": "https://github.com/GianSandoval5/curved_sidebar_navigation"
+    },
+    {
+      "name": "animated_route_breadcrumbs",
+      "description": "Animated, responsive breadcrumbs that stay synchronized with Flutter navigation. Use the included `NavigatorObserver`, provide URL-style locations from `go_router`, or control the trail manually.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-08-06T19:10:58Z",
+      "url": "https://github.com/GianSandoval5/animated_route_breadcrumbs"
+    },
+    {
+      "name": "bank_app",
+      "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
+      "language": "TypeScript",
+      "stars": 15,
+      "updated": "2026-08-17T00:45:49Z",
+      "url": "https://github.com/GianSandoval5/bank_app"
+    },
+    {
+      "name": "MobileLab",
+      "description": "MobileLab is a local-first API sandbox, embedded SQLite backend, device adapter layer, and portable scenario runner for Flutter, React Native, Android, iOS, and Capacitor. Test repeatable API, persistence, failure, and device scenarios without an external backend, cloud account, or Docker.",
+      "language": "Go",
+      "stars": 1,
+      "updated": "2026-08-10T06:24:27Z",
+      "url": "https://github.com/GianSandoval5/MobileLab"
+    },
+    {
+      "name": "full_day_community_node",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-10-09T13:25:12Z",
+      "url": "https://github.com/GianSandoval5/full_day_community_node"
+    },
+    {
+      "name": "full_day_community_hub",
+      "description": "Community Wall en tiempo real para el workshop **Flutter + Firebase**.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-10-09T13:11:04Z",
+      "url": "https://github.com/GianSandoval5/full_day_community_hub"
+    },
+    {
+      "name": "flutter-pocket-tasks",
+      "description": "Gestor de tareas offline con Flutter, Hive, arquitectura por funcionalidades y pruebas unitarias. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-11-17T03:22:07Z",
+      "url": "https://github.com/GianSandoval5/flutter-pocket-tasks"
+    },
+    {
+      "name": "flutter-despensa-clara",
+      "description": "Despensa por lotes: fechas objetivo, porciones e historial de consumo y descarte con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-11-17T14:17:43Z",
+      "url": "https://github.com/GianSandoval5/flutter-despensa-clara"
+    },
+    {
+      "name": "react-native-repara-cerca",
+      "description": "Bitácora de reparaciones: objetos, intentos, costos e historial con React Native/Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-19T00:02:54Z",
+      "url": "https://github.com/GianSandoval5/react-native-repara-cerca"
+    },
+    {
+      "name": "react-native-lectura-viva",
+      "description": "Biblioteca personal, sesiones y progreso de lectura con React Native y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-20T18:59:26Z",
+      "url": "https://github.com/GianSandoval5/react-native-lectura-viva"
+    }
+  ],
+  "pull_requests": [
+    {
+      "title": "[material_ui] Fix NavigationRail destination distribution",
+      "repository": "flutter/packages",
+      "state": "OPEN",
+      "updated": "2026-11-30T13:07:17Z",
+      "url": "https://github.com/flutter/packages/pull/13819"
+    },
+    {
+      "title": "chore(firestore): honor the test launcher platform",
+      "repository": "firebase/firebase-js-sdk",
+      "state": "OPEN",
+      "updated": "2026-11-28T12:52:14Z",
+      "url": "https://github.com/firebase/firebase-js-sdk/pull/10689"
+    },
+    {
+      "title": "fix(firestore): handle write stream errors with no pending writes",
+      "repository": "firebase/firebase-js-sdk",
+      "state": "OPEN",
+      "updated": "2026-11-26T13:17:25Z",
+      "url": "https://github.com/firebase/firebase-js-sdk/pull/10680"
+    },
+    {
+      "title": "Keep nested Fantom Text children in arrays",
+      "repository": "react/react-native",
+      "state": "OPEN",
+      "updated": "2026-11-26T13:09:32Z",
+      "url": "https://github.com/react/react-native/pull/60315"
+    },
+    {
+      "title": "[local_auth_windows] Use standard C++20 coroutines",
+      "repository": "flutter/packages",
+      "state": "OPEN",
+      "updated": "2026-11-26T12:41:59Z",
+      "url": "https://github.com/flutter/packages/pull/13793"
+    },
+    {
+      "title": "[web] Prevent semantic text field clicks from tapping ancestors",
+      "repository": "flutter/flutter",
+      "state": "OPEN",
+      "updated": "2026-11-22T17:24:33Z",
+      "url": "https://github.com/flutter/flutter/pull/197167"
+    },
+    {
+      "title": "fix(ai): keep safety ratings scoped to each candidate",
+      "repository": "firebase/firebase-js-sdk",
+      "state": "OPEN",
+      "updated": "2026-11-20T12:23:35Z",
+      "url": "https://github.com/firebase/firebase-js-sdk/pull/10656"
+    },
+    {
+      "title": "docs(setup): use public clone instructions",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-09-11T03:45:18Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/8"
+    },
+    {
+      "title": "docs(brand): add professional README and OpenBank identity",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-09-11T03:39:14Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/7"
+    },
+    {
+      "title": "docs(compatibility): record mobile v0.2.0",
+      "repository": "Flutter-Piura/openbank_docs",
+      "state": "MERGED",
+      "updated": "2026-09-11T03:19:42Z",
+      "url": "https://github.com/Flutter-Piura/openbank_docs/pull/5"
+    },
+    {
+      "title": "feat(profile): make the More section functional",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-09-11T03:17:15Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/6"
+    },
+    {
+      "title": "docs(setup): add step-by-step local run guide",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-09-11T03:05:32Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/5"
+    },
+    {
+      "title": "docs(integration): record local vertical slice 0.1.0",
+      "repository": "Flutter-Piura/openbank_docs",
+      "state": "MERGED",
+      "updated": "2026-09-11T00:58:14Z",
+      "url": "https://github.com/Flutter-Piura/openbank_docs/pull/4"
+    },
+    {
+      "title": "fix(transfers): align idempotency keys with OpenAPI",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-09-11T00:58:12Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/4"
+    },
+    {
+      "title": "feat(infra): deliver reproducible local stack",
+      "repository": "Flutter-Piura/openbank_infrastructure",
+      "state": "MERGED",
+      "updated": "2026-09-11T00:55:08Z",
+      "url": "https://github.com/Flutter-Piura/openbank_infrastructure/pull/2"
+    },
+    {
+      "title": "feat(api): deliver PostgreSQL banking MVP",
+      "repository": "Flutter-Piura/openbank_api",
+      "state": "MERGED",
+      "updated": "2026-09-11T00:53:15Z",
+      "url": "https://github.com/Flutter-Piura/openbank_api/pull/2"
+    },
+    {
+      "title": "feat(app): deliver functional Clean Architecture banking journey",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-08-31T04:59:06Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/3"
+    },
+    {
+      "title": "feat(dev): add MobileLab banking sandbox",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:46:02Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/2"
+    },
+    {
+      "title": "feat(api): define initial OpenAPI contract",
+      "repository": "Flutter-Piura/openbank_contracts",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:45:38Z",
+      "url": "https://github.com/Flutter-Piura/openbank_contracts/pull/2"
+    },
+    {
+      "title": "docs(domain): define MVP and API conventions",
+      "repository": "Flutter-Piura/openbank_docs",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:44:33Z",
+      "url": "https://github.com/Flutter-Piura/openbank_docs/pull/3"
+    },
+    {
+      "title": "chore: establish repository foundation",
+      "repository": "Flutter-Piura/openbank_docs",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:19:33Z",
+      "url": "https://github.com/Flutter-Piura/openbank_docs/pull/2"
+    },
+    {
+      "title": "chore: establish repository foundation",
+      "repository": "Flutter-Piura/openbank_infrastructure",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:19:28Z",
+      "url": "https://github.com/Flutter-Piura/openbank_infrastructure/pull/1"
+    },
+    {
+      "title": "chore: establish repository foundation",
+      "repository": "Flutter-Piura/openbank_contracts",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:19:23Z",
+      "url": "https://github.com/Flutter-Piura/openbank_contracts/pull/1"
+    },
+    {
+      "title": "chore: establish repository foundation",
+      "repository": "Flutter-Piura/openbank_api",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:19:19Z",
+      "url": "https://github.com/Flutter-Piura/openbank_api/pull/1"
+    },
+    {
+      "title": "chore: establish mobile repository foundation",
+      "repository": "Flutter-Piura/openbank_mobile",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:19:13Z",
+      "url": "https://github.com/Flutter-Piura/openbank_mobile/pull/1"
+    },
+    {
+      "title": "docs(architecture): define project foundation",
+      "repository": "Flutter-Piura/openbank_docs",
+      "state": "MERGED",
+      "updated": "2026-08-31T01:07:45Z",
+      "url": "https://github.com/Flutter-Piura/openbank_docs/pull/1"
+    },
+    {
+      "title": "fix(package_info_plus): relax win32 dependency constraint",
+      "repository": "fluttercommunity/plus_plugins",
+      "state": "CLOSED",
+      "updated": "2026-05-11T07:21:20Z",
+      "url": "https://github.com/fluttercommunity/plus_plugins/pull/3824"
+    },
+    {
+      "title": "fix(share_plus): relax win32 dependency constraint",
+      "repository": "fluttercommunity/plus_plugins",
+      "state": "CLOSED",
+      "updated": "2026-05-11T07:20:41Z",
+      "url": "https://github.com/fluttercommunity/plus_plugins/pull/3825"
+    }
+  ],
+  "days": [
+    {
+      "date": "2025-11-30",
+      "count": 0
+    },
+    {
+      "date": "2025-12-01",
+      "count": 0
+    },
+    {
+      "date": "2025-12-02",
+      "count": 0
+    },
+    {
+      "date": "2025-12-03",
+      "count": 0
+    },
+    {
+      "date": "2025-12-04",
+      "count": 0
+    },
+    {
+      "date": "2025-12-05",
+      "count": 0
+    },
+    {
+      "date": "2025-12-06",
+      "count": 0
+    },
+    {
+      "date": "2025-12-07",
+      "count": 0
+    },
+    {
+      "date": "2025-12-08",
+      "count": 0
+    },
+    {
+      "date": "2025-12-09",
+      "count": 0
+    },
+    {
+      "date": "2025-12-10",
+      "count": 0
+    },
+    {
+      "date": "2025-12-11",
+      "count": 0
+    },
+    {
+      "date": "2025-12-12",
+      "count": 0
+    },
+    {
+      "date": "2025-12-13",
+      "count": 0
+    },
+    {
+      "date": "2025-12-14",
+      "count": 0
+    },
+    {
+      "date": "2025-12-15",
+      "count": 0
+    },
+    {
+      "date": "2025-12-16",
+      "count": 0
+    },
+    {
+      "date": "2025-12-17",
+      "count": 0
+    },
+    {
+      "date": "2025-12-18",
+      "count": 0
+    },
+    {
+      "date": "2025-12-19",
+      "count": 0
+    },
+    {
+      "date": "2025-12-20",
+      "count": 3
+    },
+    {
+      "date": "2025-12-21",
+      "count": 3
+    },
+    {
+      "date": "2025-12-22",
+      "count": 0
+    },
+    {
+      "date": "2025-12-23",
+      "count": 0
+    },
+    {
+      "date": "2025-12-24",
+      "count": 0
+    },
+    {
+      "date": "2025-12-25",
+      "count": 0
+    },
+    {
+      "date": "2025-12-26",
+      "count": 0
+    },
+    {
+      "date": "2025-12-27",
+      "count": 0
+    },
+    {
+      "date": "2025-12-28",
+      "count": 0
+    },
+    {
+      "date": "2025-12-29",
+      "count": 0
+    },
+    {
+      "date": "2025-12-30",
+      "count": 0
+    },
+    {
+      "date": "2025-12-31",
+      "count": 0
+    },
+    {
+      "date": "2026-01-01",
+      "count": 0
+    },
+    {
+      "date": "2026-01-02",
+      "count": 0
+    },
+    {
+      "date": "2026-01-03",
+      "count": 0
+    },
+    {
+      "date": "2026-01-04",
+      "count": 12
+    },
+    {
+      "date": "2026-01-05",
+      "count": 0
+    },
+    {
+      "date": "2026-01-06",
+      "count": 0
+    },
+    {
+      "date": "2026-01-07",
+      "count": 0
+    },
+    {
+      "date": "2026-01-08",
+      "count": 0
+    },
+    {
+      "date": "2026-01-09",
+      "count": 1
+    },
+    {
+      "date": "2026-01-10",
+      "count": 9
+    },
+    {
+      "date": "2026-01-11",
+      "count": 0
+    },
+    {
+      "date": "2026-01-12",
+      "count": 0
+    },
+    {
+      "date": "2026-01-13",
+      "count": 0
+    },
+    {
+      "date": "2026-01-14",
+      "count": 0
+    },
+    {
+      "date": "2026-01-15",
+      "count": 0
+    },
+    {
+      "date": "2026-01-16",
+      "count": 0
+    },
+    {
+      "date": "2026-01-17",
+      "count": 0
+    },
+    {
+      "date": "2026-01-18",
+      "count": 0
+    },
+    {
+      "date": "2026-01-19",
+      "count": 0
+    },
+    {
+      "date": "2026-01-20",
+      "count": 0
+    },
+    {
+      "date": "2026-01-21",
+      "count": 0
+    },
+    {
+      "date": "2026-01-22",
+      "count": 0
+    },
+    {
+      "date": "2026-01-23",
+      "count": 0
+    },
+    {
+      "date": "2026-01-24",
+      "count": 0
+    },
+    {
+      "date": "2026-01-25",
+      "count": 0
+    },
+    {
+      "date": "2026-01-26",
+      "count": 0
+    },
+    {
+      "date": "2026-01-27",
+      "count": 0
+    },
+    {
+      "date": "2026-01-28",
+      "count": 0
+    },
+    {
+      "date": "2026-01-29",
+      "count": 0
+    },
+    {
+      "date": "2026-01-30",
+      "count": 0
+    },
+    {
+      "date": "2026-01-31",
+      "count": 0
+    },
+    {
+      "date": "2026-02-01",
+      "count": 0
+    },
+    {
+      "date": "2026-02-02",
+      "count": 0
+    },
+    {
+      "date": "2026-02-03",
+      "count": 0
+    },
+    {
+      "date": "2026-02-04",
+      "count": 0
+    },
+    {
+      "date": "2026-02-05",
+      "count": 0
+    },
+    {
+      "date": "2026-02-06",
+      "count": 0
+    },
+    {
+      "date": "2026-02-07",
+      "count": 4
+    },
+    {
+      "date": "2026-02-08",
+      "count": 7
+    },
+    {
+      "date": "2026-02-09",
+      "count": 0
+    },
+    {
+      "date": "2026-02-10",
+      "count": 0
+    },
+    {
+      "date": "2026-02-11",
+      "count": 0
+    },
+    {
+      "date": "2026-02-12",
+      "count": 0
+    },
+    {
+      "date": "2026-02-13",
+      "count": 0
+    },
+    {
+      "date": "2026-02-14",
+      "count": 0
+    },
+    {
+      "date": "2026-02-15",
+      "count": 0
+    },
+    {
+      "date": "2026-02-16",
+      "count": 0
+    },
+    {
+      "date": "2026-02-17",
+      "count": 0
+    },
+    {
+      "date": "2026-02-18",
+      "count": 0
+    },
+    {
+      "date": "2026-02-19",
+      "count": 0
+    },
+    {
+      "date": "2026-02-20",
+      "count": 0
+    },
+    {
+      "date": "2026-02-21",
+      "count": 0
+    },
+    {
+      "date": "2026-02-22",
+      "count": 0
+    },
+    {
+      "date": "2026-02-23",
+      "count": 0
+    },
+    {
+      "date": "2026-02-24",
+      "count": 2
+    },
+    {
+      "date": "2026-02-25",
+      "count": 1
+    },
+    {
+      "date": "2026-02-26",
+      "count": 0
+    },
+    {
+      "date": "2026-02-27",
+      "count": 0
+    },
+    {
+      "date": "2026-02-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-01",
+      "count": 0
+    },
+    {
+      "date": "2026-03-02",
+      "count": 0
+    },
+    {
+      "date": "2026-03-03",
+      "count": 0
+    },
+    {
+      "date": "2026-03-04",
+      "count": 0
+    },
+    {
+      "date": "2026-03-05",
+      "count": 0
+    },
+    {
+      "date": "2026-03-06",
+      "count": 0
+    },
+    {
+      "date": "2026-03-07",
+      "count": 0
+    },
+    {
+      "date": "2026-03-08",
+      "count": 0
+    },
+    {
+      "date": "2026-03-09",
+      "count": 0
+    },
+    {
+      "date": "2026-03-10",
+      "count": 0
+    },
+    {
+      "date": "2026-03-11",
+      "count": 0
+    },
+    {
+      "date": "2026-03-12",
+      "count": 0
+    },
+    {
+      "date": "2026-03-13",
+      "count": 0
+    },
+    {
+      "date": "2026-03-14",
+      "count": 0
+    },
+    {
+      "date": "2026-03-15",
+      "count": 0
+    },
+    {
+      "date": "2026-03-16",
+      "count": 0
+    },
+    {
+      "date": "2026-03-17",
+      "count": 0
+    },
+    {
+      "date": "2026-03-18",
+      "count": 0
+    },
+    {
+      "date": "2026-03-19",
+      "count": 0
+    },
+    {
+      "date": "2026-03-20",
+      "count": 0
+    },
+    {
+      "date": "2026-03-21",
+      "count": 0
+    },
+    {
+      "date": "2026-03-22",
+      "count": 0
+    },
+    {
+      "date": "2026-03-23",
+      "count": 0
+    },
+    {
+      "date": "2026-03-24",
+      "count": 0
+    },
+    {
+      "date": "2026-03-25",
+      "count": 0
+    },
+    {
+      "date": "2026-03-26",
+      "count": 0
+    },
+    {
+      "date": "2026-03-27",
+      "count": 0
+    },
+    {
+      "date": "2026-03-28",
+      "count": 0
+    },
+    {
+      "date": "2026-03-29",
+      "count": 0
+    },
+    {
+      "date": "2026-03-30",
+      "count": 0
+    },
+    {
+      "date": "2026-03-31",
+      "count": 0
+    },
+    {
+      "date": "2026-04-01",
+      "count": 0
+    },
+    {
+      "date": "2026-04-02",
+      "count": 0
+    },
+    {
+      "date": "2026-04-03",
+      "count": 0
+    },
+    {
+      "date": "2026-04-04",
+      "count": 0
+    },
+    {
+      "date": "2026-04-05",
+      "count": 0
+    },
+    {
+      "date": "2026-04-06",
+      "count": 0
+    },
+    {
+      "date": "2026-04-07",
+      "count": 0
+    },
+    {
+      "date": "2026-04-08",
+      "count": 0
+    },
+    {
+      "date": "2026-04-09",
+      "count": 0
+    },
+    {
+      "date": "2026-04-10",
+      "count": 0
+    },
+    {
+      "date": "2026-04-11",
+      "count": 0
+    },
+    {
+      "date": "2026-04-12",
+      "count": 0
+    },
+    {
+      "date": "2026-04-13",
+      "count": 0
+    },
+    {
+      "date": "2026-04-14",
+      "count": 0
+    },
+    {
+      "date": "2026-04-15",
+      "count": 0
+    },
+    {
+      "date": "2026-04-16",
+      "count": 0
+    },
+    {
+      "date": "2026-04-17",
+      "count": 1
+    },
+    {
+      "date": "2026-04-18",
+      "count": 2
+    },
+    {
+      "date": "2026-04-19",
+      "count": 0
+    },
+    {
+      "date": "2026-04-20",
+      "count": 0
+    },
+    {
+      "date": "2026-04-21",
+      "count": 0
+    },
+    {
+      "date": "2026-04-22",
+      "count": 0
+    },
+    {
+      "date": "2026-04-23",
+      "count": 0
+    },
+    {
+      "date": "2026-04-24",
+      "count": 0
+    },
+    {
+      "date": "2026-04-25",
+      "count": 0
+    },
+    {
+      "date": "2026-04-26",
+      "count": 0
+    },
+    {
+      "date": "2026-04-27",
+      "count": 0
+    },
+    {
+      "date": "2026-04-28",
+      "count": 0
+    },
+    {
+      "date": "2026-04-29",
+      "count": 0
+    },
+    {
+      "date": "2026-04-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-01",
+      "count": 0
+    },
+    {
+      "date": "2026-05-02",
+      "count": 0
+    },
+    {
+      "date": "2026-05-03",
+      "count": 0
+    },
+    {
+      "date": "2026-05-04",
+      "count": 0
+    },
+    {
+      "date": "2026-05-05",
+      "count": 0
+    },
+    {
+      "date": "2026-05-06",
+      "count": 0
+    },
+    {
+      "date": "2026-05-07",
+      "count": 0
+    },
+    {
+      "date": "2026-05-08",
+      "count": 0
+    },
+    {
+      "date": "2026-05-09",
+      "count": 0
+    },
+    {
+      "date": "2026-05-10",
+      "count": 0
+    },
+    {
+      "date": "2026-05-11",
+      "count": 3
+    },
+    {
+      "date": "2026-05-12",
+      "count": 0
+    },
+    {
+      "date": "2026-05-13",
+      "count": 0
+    },
+    {
+      "date": "2026-05-14",
+      "count": 0
+    },
+    {
+      "date": "2026-05-15",
+      "count": 0
+    },
+    {
+      "date": "2026-05-16",
+      "count": 0
+    },
+    {
+      "date": "2026-05-17",
+      "count": 0
+    },
+    {
+      "date": "2026-05-18",
+      "count": 22
+    },
+    {
+      "date": "2026-05-19",
+      "count": 6
+    },
+    {
+      "date": "2026-05-20",
+      "count": 0
+    },
+    {
+      "date": "2026-05-21",
+      "count": 0
+    },
+    {
+      "date": "2026-05-22",
+      "count": 0
+    },
+    {
+      "date": "2026-05-23",
+      "count": 7
+    },
+    {
+      "date": "2026-05-24",
+      "count": 0
+    },
+    {
+      "date": "2026-05-25",
+      "count": 0
+    },
+    {
+      "date": "2026-05-26",
+      "count": 0
+    },
+    {
+      "date": "2026-05-27",
+      "count": 0
+    },
+    {
+      "date": "2026-05-28",
+      "count": 3
+    },
+    {
+      "date": "2026-05-29",
+      "count": 0
+    },
+    {
+      "date": "2026-05-30",
+      "count": 0
+    },
+    {
+      "date": "2026-05-31",
+      "count": 0
+    },
+    {
+      "date": "2026-06-01",
+      "count": 0
+    },
+    {
+      "date": "2026-06-02",
+      "count": 0
+    },
+    {
+      "date": "2026-06-03",
+      "count": 0
+    },
+    {
+      "date": "2026-06-04",
+      "count": 0
+    },
+    {
+      "date": "2026-06-05",
+      "count": 0
+    },
+    {
+      "date": "2026-06-06",
+      "count": 0
+    },
+    {
+      "date": "2026-06-07",
+      "count": 7
+    },
+    {
+      "date": "2026-06-08",
+      "count": 0
+    },
+    {
+      "date": "2026-06-09",
+      "count": 0
+    },
+    {
+      "date": "2026-06-10",
+      "count": 0
+    },
+    {
+      "date": "2026-06-11",
+      "count": 0
+    },
+    {
+      "date": "2026-06-12",
+      "count": 1
+    },
+    {
+      "date": "2026-06-13",
+      "count": 1
+    },
+    {
+      "date": "2026-06-14",
+      "count": 0
+    },
+    {
+      "date": "2026-06-15",
+      "count": 0
+    },
+    {
+      "date": "2026-06-16",
+      "count": 0
+    },
+    {
+      "date": "2026-06-17",
+      "count": 0
+    },
+    {
+      "date": "2026-06-18",
+      "count": 0
+    },
+    {
+      "date": "2026-06-19",
+      "count": 5
+    },
+    {
+      "date": "2026-06-20",
+      "count": 0
+    },
+    {
+      "date": "2026-06-21",
+      "count": 0
+    },
+    {
+      "date": "2026-06-22",
+      "count": 6
+    },
+    {
+      "date": "2026-06-23",
+      "count": 0
+    },
+    {
+      "date": "2026-06-24",
+      "count": 0
+    },
+    {
+      "date": "2026-06-25",
+      "count": 0
+    },
+    {
+      "date": "2026-06-26",
+      "count": 3
+    },
+    {
+      "date": "2026-06-27",
+      "count": 0
+    },
+    {
+      "date": "2026-06-28",
+      "count": 0
+    },
+    {
+      "date": "2026-06-29",
+      "count": 0
+    },
+    {
+      "date": "2026-06-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-01",
+      "count": 0
+    },
+    {
+      "date": "2026-07-02",
+      "count": 0
+    },
+    {
+      "date": "2026-07-03",
+      "count": 0
+    },
+    {
+      "date": "2026-07-04",
+      "count": 0
+    },
+    {
+      "date": "2026-07-05",
+      "count": 0
+    },
+    {
+      "date": "2026-07-06",
+      "count": 0
+    },
+    {
+      "date": "2026-07-07",
+      "count": 0
+    },
+    {
+      "date": "2026-07-08",
+      "count": 0
+    },
+    {
+      "date": "2026-07-09",
+      "count": 0
+    },
+    {
+      "date": "2026-07-10",
+      "count": 0
+    },
+    {
+      "date": "2026-07-11",
+      "count": 0
+    },
+    {
+      "date": "2026-07-12",
+      "count": 0
+    },
+    {
+      "date": "2026-07-13",
+      "count": 0
+    },
+    {
+      "date": "2026-07-14",
+      "count": 0
+    },
+    {
+      "date": "2026-07-15",
+      "count": 0
+    },
+    {
+      "date": "2026-07-16",
+      "count": 0
+    },
+    {
+      "date": "2026-07-17",
+      "count": 0
+    },
+    {
+      "date": "2026-07-18",
+      "count": 0
+    },
+    {
+      "date": "2026-07-19",
+      "count": 2
+    },
+    {
+      "date": "2026-07-20",
+      "count": 1
+    },
+    {
+      "date": "2026-07-21",
+      "count": 0
+    },
+    {
+      "date": "2026-07-22",
+      "count": 0
+    },
+    {
+      "date": "2026-07-23",
+      "count": 0
+    },
+    {
+      "date": "2026-07-24",
+      "count": 0
+    },
+    {
+      "date": "2026-07-25",
+      "count": 1
+    },
+    {
+      "date": "2026-07-26",
+      "count": 0
+    },
+    {
+      "date": "2026-07-27",
+      "count": 0
+    },
+    {
+      "date": "2026-07-28",
+      "count": 0
+    },
+    {
+      "date": "2026-07-29",
+      "count": 0
+    },
+    {
+      "date": "2026-07-30",
+      "count": 0
+    },
+    {
+      "date": "2026-07-31",
+      "count": 0
+    },
+    {
+      "date": "2026-08-01",
+      "count": 0
+    },
+    {
+      "date": "2026-08-02",
+      "count": 0
+    },
+    {
+      "date": "2026-08-03",
+      "count": 0
+    },
+    {
+      "date": "2026-08-04",
+      "count": 0
+    },
+    {
+      "date": "2026-08-05",
+      "count": 0
+    },
+    {
+      "date": "2026-08-06",
+      "count": 10
+    },
+    {
+      "date": "2026-08-07",
+      "count": 0
+    },
+    {
+      "date": "2026-08-08",
+      "count": 0
+    },
+    {
+      "date": "2026-08-09",
+      "count": 29
+    },
+    {
+      "date": "2026-08-10",
+      "count": 1
+    },
+    {
+      "date": "2026-08-11",
+      "count": 0
+    },
+    {
+      "date": "2026-08-12",
+      "count": 0
+    },
+    {
+      "date": "2026-08-13",
+      "count": 0
+    },
+    {
+      "date": "2026-08-14",
+      "count": 0
+    },
+    {
+      "date": "2026-08-15",
+      "count": 0
+    },
+    {
+      "date": "2026-08-16",
+      "count": 10
+    },
+    {
+      "date": "2026-08-17",
+      "count": 0
+    },
+    {
+      "date": "2026-08-18",
+      "count": 0
+    },
+    {
+      "date": "2026-08-19",
+      "count": 0
+    },
+    {
+      "date": "2026-08-20",
+      "count": 0
+    },
+    {
+      "date": "2026-08-21",
+      "count": 0
+    },
+    {
+      "date": "2026-08-22",
+      "count": 0
+    },
+    {
+      "date": "2026-08-23",
+      "count": 0
+    },
+    {
+      "date": "2026-08-24",
+      "count": 0
+    },
+    {
+      "date": "2026-08-25",
+      "count": 0
+    },
+    {
+      "date": "2026-08-26",
+      "count": 0
+    },
+    {
+      "date": "2026-08-27",
+      "count": 0
+    },
+    {
+      "date": "2026-08-28",
+      "count": 0
+    },
+    {
+      "date": "2026-08-29",
+      "count": 0
+    },
+    {
+      "date": "2026-08-30",
+      "count": 27
+    },
+    {
+      "date": "2026-08-31",
+      "count": 2
+    },
+    {
+      "date": "2026-09-01",
+      "count": 0
+    },
+    {
+      "date": "2026-09-02",
+      "count": 0
+    },
+    {
+      "date": "2026-09-03",
+      "count": 0
+    },
+    {
+      "date": "2026-09-04",
+      "count": 0
+    },
+    {
+      "date": "2026-09-05",
+      "count": 0
+    },
+    {
+      "date": "2026-09-06",
+      "count": 0
+    },
+    {
+      "date": "2026-09-07",
+      "count": 0
+    },
+    {
+      "date": "2026-09-08",
+      "count": 0
+    },
+    {
+      "date": "2026-09-09",
+      "count": 0
+    },
+    {
+      "date": "2026-09-10",
+      "count": 8
+    },
+    {
+      "date": "2026-09-11",
+      "count": 0
+    },
+    {
+      "date": "2026-09-12",
+      "count": 0
+    },
+    {
+      "date": "2026-09-13",
+      "count": 0
+    },
+    {
+      "date": "2026-09-14",
+      "count": 0
+    },
+    {
+      "date": "2026-09-15",
+      "count": 0
+    },
+    {
+      "date": "2026-09-16",
+      "count": 0
+    },
+    {
+      "date": "2026-09-17",
+      "count": 0
+    },
+    {
+      "date": "2026-09-18",
+      "count": 0
+    },
+    {
+      "date": "2026-09-19",
+      "count": 0
+    },
+    {
+      "date": "2026-09-20",
+      "count": 0
+    },
+    {
+      "date": "2026-09-21",
+      "count": 0
+    },
+    {
+      "date": "2026-09-22",
+      "count": 0
+    },
+    {
+      "date": "2026-09-23",
+      "count": 0
+    },
+    {
+      "date": "2026-09-24",
+      "count": 0
+    },
+    {
+      "date": "2026-09-25",
+      "count": 0
+    },
+    {
+      "date": "2026-09-26",
+      "count": 0
+    },
+    {
+      "date": "2026-09-27",
+      "count": 0
+    },
+    {
+      "date": "2026-09-28",
+      "count": 0
+    },
+    {
+      "date": "2026-09-29",
+      "count": 0
+    },
+    {
+      "date": "2026-09-30",
+      "count": 0
+    },
+    {
+      "date": "2026-10-01",
+      "count": 0
+    },
+    {
+      "date": "2026-10-02",
+      "count": 0
+    },
+    {
+      "date": "2026-10-03",
+      "count": 0
+    },
+    {
+      "date": "2026-10-04",
+      "count": 0
+    },
+    {
+      "date": "2026-10-05",
+      "count": 0
+    },
+    {
+      "date": "2026-10-06",
+      "count": 0
+    },
+    {
+      "date": "2026-10-07",
+      "count": 0
+    },
+    {
+      "date": "2026-10-08",
+      "count": 1
+    },
+    {
+      "date": "2026-10-09",
+      "count": 2
+    },
+    {
+      "date": "2026-10-10",
+      "count": 0
+    },
+    {
+      "date": "2026-10-11",
+      "count": 0
+    },
+    {
+      "date": "2026-10-12",
+      "count": 0
+    },
+    {
+      "date": "2026-10-13",
+      "count": 0
+    },
+    {
+      "date": "2026-10-14",
+      "count": 0
+    },
+    {
+      "date": "2026-10-15",
+      "count": 0
+    },
+    {
+      "date": "2026-10-16",
+      "count": 0
+    },
+    {
+      "date": "2026-10-17",
+      "count": 0
+    },
+    {
+      "date": "2026-10-18",
+      "count": 0
+    },
+    {
+      "date": "2026-10-19",
+      "count": 0
+    },
+    {
+      "date": "2026-10-20",
+      "count": 0
+    },
+    {
+      "date": "2026-10-21",
+      "count": 0
+    },
+    {
+      "date": "2026-10-22",
+      "count": 0
+    },
+    {
+      "date": "2026-10-23",
+      "count": 0
+    },
+    {
+      "date": "2026-10-24",
+      "count": 0
+    },
+    {
+      "date": "2026-10-25",
+      "count": 0
+    },
+    {
+      "date": "2026-10-26",
+      "count": 0
+    },
+    {
+      "date": "2026-10-27",
+      "count": 0
+    },
+    {
+      "date": "2026-10-28",
+      "count": 0
+    },
+    {
+      "date": "2026-10-29",
+      "count": 0
+    },
+    {
+      "date": "2026-10-30",
+      "count": 0
+    },
+    {
+      "date": "2026-10-31",
+      "count": 0
+    },
+    {
+      "date": "2026-11-01",
+      "count": 0
+    },
+    {
+      "date": "2026-11-02",
+      "count": 0
+    },
+    {
+      "date": "2026-11-03",
+      "count": 0
+    },
+    {
+      "date": "2026-11-04",
+      "count": 0
+    },
+    {
+      "date": "2026-11-05",
+      "count": 0
+    },
+    {
+      "date": "2026-11-06",
+      "count": 0
+    },
+    {
+      "date": "2026-11-07",
+      "count": 0
+    },
+    {
+      "date": "2026-11-08",
+      "count": 0
+    },
+    {
+      "date": "2026-11-09",
+      "count": 0
+    },
+    {
+      "date": "2026-11-10",
+      "count": 0
+    },
+    {
+      "date": "2026-11-11",
+      "count": 0
+    },
+    {
+      "date": "2026-11-12",
+      "count": 0
+    },
+    {
+      "date": "2026-11-13",
+      "count": 0
+    },
+    {
+      "date": "2026-11-14",
+      "count": 0
+    },
+    {
+      "date": "2026-11-15",
+      "count": 0
+    },
+    {
+      "date": "2026-11-16",
+      "count": 5
+    },
+    {
+      "date": "2026-11-17",
+      "count": 4
+    },
+    {
+      "date": "2026-11-18",
+      "count": 0
+    },
+    {
+      "date": "2026-11-19",
+      "count": 2
+    },
+    {
+      "date": "2026-11-20",
+      "count": 4
+    },
+    {
+      "date": "2026-11-21",
+      "count": 2
+    },
+    {
+      "date": "2026-11-22",
+      "count": 4
+    },
+    {
+      "date": "2026-11-23",
+      "count": 2
+    },
+    {
+      "date": "2026-11-24",
+      "count": 4
+    },
+    {
+      "date": "2026-11-25",
+      "count": 2
+    },
+    {
+      "date": "2026-11-26",
+      "count": 6
+    },
+    {
+      "date": "2026-11-27",
+      "count": 3
+    },
+    {
+      "date": "2026-11-28",
+      "count": 2
+    },
+    {
+      "date": "2026-11-29",
+      "count": 2
+    },
+    {
+      "date": "2026-11-30",
+      "count": 3
+    },
+    {
+      "date": "2026-12-01",
+      "count": 8
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
+    }
+  ],
+  "packages": [
+    {
+      "registry": "pub.dev",
+      "name": "screaming_architecture",
+      "version": "1.0.2",
+      "url": "https://pub.dev/packages/screaming_architecture"
+    },
+    {
+      "registry": "pub.dev",
+      "name": "modal_date_picker",
+      "version": "0.0.9",
+      "url": "https://pub.dev/packages/modal_date_picker"
+    },
+    {
+      "registry": "pub.dev",
+      "name": "share_image_whatsapp",
+      "version": "1.0.5",
+      "url": "https://pub.dev/packages/share_image_whatsapp"
+    },
+    {
+      "registry": "pub.dev",
+      "name": "flutter_animated_bubble_background",
+      "version": "0.0.2",
+      "url": "https://pub.dev/packages/flutter_animated_bubble_background"
+    },
+    {
+      "registry": "npm",
+      "name": "react-native-custom-keyboard-pro",
+      "version": "1.0.2",
+      "url": "https://www.npmjs.com/package/react-native-custom-keyboard-pro"
+    },
+    {
+      "registry": "npm",
+      "name": "react-native-sliver",
+      "version": "0.1.2",
+      "url": "https://www.npmjs.com/package/react-native-sliver"
+    }
+  ],
+  "unavailable_sources": [],
+  "updated": "2026-12-02T04:52:37+00:00"
+}
