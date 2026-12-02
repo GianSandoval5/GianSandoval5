@@ -32,22 +32,22 @@ def universe(rows,frame,text,rect):
     body='<circle cx="500" cy="231" r="155" fill="none" stroke="#30435e" stroke-dasharray="3 7"/><circle cx="500" cy="231" r="85" fill="none" stroke="#253d59"/>'
     for i,r in enumerate(featured):
         a=2*math.pi*i/max(1,len(featured))-math.pi/2
-        x=500+365*math.cos(a)
-        y=231+128*math.sin(a)
+        x=155 if i<6 else 845
+        y=83+(i%6)*59
         color=COLORS.get(r.get("language"),"#94a3b8")
         body+=f'<path d="M500 231L{x:.1f} {y:.1f}" stroke="{color}" opacity=".28" stroke-dasharray="3 5"/>'
     for i,r in enumerate(featured):
         a=2*math.pi*i/max(1,len(featured))-math.pi/2
-        x=500+365*math.cos(a)
-        y=231+128*math.sin(a)
+        x=155 if i<6 else 845
+        y=83+(i%6)*59
         color=COLORS.get(r.get("language"),"#94a3b8")
         body+=rect(x-111,y-23,222,46,"#102139",color)
         body+=text(x,y-3,compact(r["name"],25),12,"#e6edf7","middle","bold")
         body+=text(x,y+13,f'{r.get("language") or "Other"} / {r.get("stargazers_count",0)} stars',10,color,"middle")
     body+='<circle cx="500" cy="231" r="58" fill="#142943" stroke="#38bdf8" stroke-width="2"/>'
     body+=text(500,223,len(rows),31,"#f1f5f9","middle","bold")+text(500,244,"PUBLIC PROJECTS",11,"#7dd3fc","middle")
-    body+=text(30,407,"Active, owned public repositories · up to 12 ranked by stars, then recent push",12,"#9fb5d0")
-    return frame("05 / PROJECT UNIVERSE","PUBLIC REPOSITORIES",428,body)
+    body+=text(30,430,"Active, owned public repositories · up to 12 ranked by stars, then recent push",12,"#9fb5d0")
+    return frame("05 / PROJECT UNIVERSE","PUBLIC REPOSITORIES",450,body)
 
 def vault(rows,prs,frame,text,rect):
     merged=sum(bool(p.get("pull_request",{}).get("merged_at")) for p in prs)
