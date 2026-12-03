@@ -1,68 +1,92 @@
 {
   "projects": [
     {
-      "name": "GianSandoval5",
-      "description": "",
-      "language": "Python",
-      "stars": 2,
-      "updated": "2026-12-02T05:02:58Z",
-      "url": "https://github.com/GianSandoval5/GianSandoval5"
-    },
-    {
-      "name": "flutter-ensayo-seguro",
-      "description": "Bitácora privada para planificar, practicar y evaluar simulacros familiares con Flutter y MobileLab SQLite. [mobile-daily]",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-12-01T13:59:31Z",
-      "url": "https://github.com/GianSandoval5/flutter-ensayo-seguro"
-    },
-    {
-      "name": "react-native-antes-de-reemplazar",
-      "description": "Diario local para documentar intentos de reparación y decisiones con Expo y MobileLab SQLite. [mobile-daily]",
+      "name": "react-native-pulso-respaldo",
+      "description": "Planificador doméstico de respaldo energético con simulacros, React Native Expo y MobileLab SQLite. [mobile-daily]",
       "language": "TypeScript",
-      "stars": 0,
-      "updated": "2026-11-30T14:17:02Z",
-      "url": "https://github.com/GianSandoval5/react-native-antes-de-reemplazar"
+      "stars": 1,
+      "updated": "2026-11-24T14:10:41Z",
+      "url": "https://github.com/GianSandoval5/react-native-pulso-respaldo"
     },
     {
-      "name": "flutter-despensa-a-tiempo",
-      "description": "Planificador local para aprovechar alimentos con Flutter y MobileLab SQLite. [mobile-daily]",
+      "name": "flutter-minuto-de-escena",
+      "description": "Cuaderno de ensayo para ponentes con guiones por bloques, cronómetro e historial en MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
-      "stars": 0,
-      "updated": "2026-11-29T14:29:21Z",
-      "url": "https://github.com/GianSandoval5/flutter-despensa-a-tiempo"
-    },
-    {
-      "name": "react-native-acuerdo-breve",
-      "description": "Facilitador de reuniones con agenda, decisiones y acciones usando Expo y MobileLab SQLite. [mobile-daily]",
-      "language": "TypeScript",
-      "stars": 0,
-      "updated": "2026-11-28T14:29:26Z",
-      "url": "https://github.com/GianSandoval5/react-native-acuerdo-breve"
-    },
-    {
-      "name": "flutter-huerto-en-calma",
-      "description": "Organizador de cuidados de plantas con observación de humedad, Flutter y MobileLab SQLite. [mobile-daily]",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-11-27T13:47:58Z",
-      "url": "https://github.com/GianSandoval5/flutter-huerto-en-calma"
-    },
-    {
-      "name": "react-native-rodada-lista",
-      "description": "Asistente de chequeo y mantenimiento de bicicletas con React Native Expo y MobileLab SQLite. [mobile-daily]",
-      "language": "TypeScript",
-      "stars": 0,
-      "updated": "2026-11-26T13:23:46Z",
-      "url": "https://github.com/GianSandoval5/react-native-rodada-lista"
+      "stars": 1,
+      "updated": "2026-11-24T02:46:03Z",
+      "url": "https://github.com/GianSandoval5/flutter-minuto-de-escena"
     },
     {
       "name": "flutter-maleta-clara",
       "description": "Planificador de equipaje por peso, prioridad y comprobaciones con Flutter y MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "updated": "2026-11-25T14:28:16Z",
       "url": "https://github.com/GianSandoval5/flutter-maleta-clara"
+    },
+    {
+      "name": "react-native-rodada-lista",
+      "description": "Asistente de chequeo y mantenimiento de bicicletas con React Native Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-26T13:23:46Z",
+      "url": "https://github.com/GianSandoval5/react-native-rodada-lista"
+    },
+    {
+      "name": "flutter-huerto-en-calma",
+      "description": "Organizador de cuidados de plantas con observación de humedad, Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-11-27T13:47:58Z",
+      "url": "https://github.com/GianSandoval5/flutter-huerto-en-calma"
+    },
+    {
+      "name": "react-native-acuerdo-breve",
+      "description": "Facilitador de reuniones con agenda, decisiones y acciones usando Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-28T14:29:26Z",
+      "url": "https://github.com/GianSandoval5/react-native-acuerdo-breve"
+    },
+    {
+      "name": "flutter-despensa-a-tiempo",
+      "description": "Planificador local para aprovechar alimentos con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-11-29T14:29:21Z",
+      "url": "https://github.com/GianSandoval5/flutter-despensa-a-tiempo"
+    },
+    {
+      "name": "react-native-antes-de-reemplazar",
+      "description": "Diario local para documentar intentos de reparación y decisiones con Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-11-30T14:17:02Z",
+      "url": "https://github.com/GianSandoval5/react-native-antes-de-reemplazar"
+    },
+    {
+      "name": "flutter-ensayo-seguro",
+      "description": "Bitácora privada para planificar, practicar y evaluar simulacros familiares con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-12-01T13:59:31Z",
+      "url": "https://github.com/GianSandoval5/flutter-ensayo-seguro"
+    },
+    {
+      "name": "react-native-pausa-sonora",
+      "description": "Bitácora privada de percepción sonora y experimentos contextuales con Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-12-02T13:22:19Z",
+      "url": "https://github.com/GianSandoval5/react-native-pausa-sonora"
+    },
+    {
+      "name": "GianSandoval5",
+      "description": "",
+      "language": "Python",
+      "stars": 2,
+      "updated": "2026-12-02T15:00:21Z",
+      "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
       "name": "movie_app",
@@ -71,22 +95,6 @@
       "stars": 27,
       "updated": "2025-06-26T04:05:36Z",
       "url": "https://github.com/GianSandoval5/movie_app"
-    },
-    {
-      "name": "react-native-pulso-respaldo",
-      "description": "Planificador doméstico de respaldo energético con simulacros, React Native Expo y MobileLab SQLite. [mobile-daily]",
-      "language": "TypeScript",
-      "stars": 0,
-      "updated": "2026-11-24T14:10:41Z",
-      "url": "https://github.com/GianSandoval5/react-native-pulso-respaldo"
-    },
-    {
-      "name": "flutter-minuto-de-escena",
-      "description": "Cuaderno de ensayo para ponentes con guiones por bloques, cronómetro e historial en MobileLab SQLite. [mobile-daily]",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-11-24T02:46:03Z",
-      "url": "https://github.com/GianSandoval5/flutter-minuto-de-escena"
     },
     {
       "name": "flutter-presta-cerca",
@@ -129,20 +137,20 @@
       "url": "https://github.com/GianSandoval5/onboardPageView"
     },
     {
-      "name": "splashscreen5",
-      "description": "",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-07-09T00:28:25Z",
-      "url": "https://github.com/GianSandoval5/splashscreen5"
-    },
-    {
       "name": "widget_TabBar",
       "description": "Widget TabBar Flutter",
       "language": "C++",
       "stars": 1,
       "updated": "2023-02-11T16:47:04Z",
       "url": "https://github.com/GianSandoval5/widget_TabBar"
+    },
+    {
+      "name": "splashscreen5",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-07-09T00:28:25Z",
+      "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
       "name": "kids_app",
@@ -537,20 +545,20 @@
       "url": "https://github.com/GianSandoval5/screaming-arch"
     },
     {
-      "name": "io-card-platform",
-      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
-      "language": "TypeScript",
-      "stars": 1,
-      "updated": "2026-05-28T16:53:55Z",
-      "url": "https://github.com/GianSandoval5/io-card-platform"
-    },
-    {
       "name": "mundialito",
       "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-06-07T06:03:46Z",
       "url": "https://github.com/GianSandoval5/mundialito"
+    },
+    {
+      "name": "io-card-platform",
+      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-28T16:53:55Z",
+      "url": "https://github.com/GianSandoval5/io-card-platform"
     },
     {
       "name": "communityops-anna-app",
@@ -593,20 +601,20 @@
       "url": "https://github.com/GianSandoval5/animated_route_breadcrumbs"
     },
     {
-      "name": "bank_app",
-      "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
-      "language": "TypeScript",
-      "stars": 15,
-      "updated": "2026-08-17T00:45:49Z",
-      "url": "https://github.com/GianSandoval5/bank_app"
-    },
-    {
       "name": "MobileLab",
       "description": "MobileLab is a local-first API sandbox, embedded SQLite backend, device adapter layer, and portable scenario runner for Flutter, React Native, Android, iOS, and Capacitor. Test repeatable API, persistence, failure, and device scenarios without an external backend, cloud account, or Docker.",
       "language": "Go",
       "stars": 1,
       "updated": "2026-08-10T06:24:27Z",
       "url": "https://github.com/GianSandoval5/MobileLab"
+    },
+    {
+      "name": "bank_app",
+      "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
+      "language": "TypeScript",
+      "stars": 15,
+      "updated": "2026-08-17T00:45:49Z",
+      "url": "https://github.com/GianSandoval5/bank_app"
     },
     {
       "name": "full_day_community_node",
@@ -662,7 +670,7 @@
       "title": "[material_ui] Fix NavigationRail destination distribution",
       "repository": "flutter/packages",
       "state": "OPEN",
-      "updated": "2026-11-30T13:07:17Z",
+      "updated": "2026-12-02T12:34:44Z",
       "url": "https://github.com/flutter/packages/pull/13819"
     },
     {
@@ -2326,7 +2334,11 @@
     },
     {
       "date": "2026-12-02",
-      "count": 2
+      "count": 8
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0
     }
   ],
   "packages": [
@@ -2368,5 +2380,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-02T05:03:16+00:00"
+  "updated": "2026-12-03T13:36:28+00:00"
 }
