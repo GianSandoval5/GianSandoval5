@@ -1,6 +1,30 @@
 {
   "projects": [
     {
+      "name": "react-native-relevo-claro",
+      "description": "Relevos estructurados para compartir contexto, preguntas y confirmaciones con React Native y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-12-04T13:58:40Z",
+      "url": "https://github.com/GianSandoval5/react-native-relevo-claro"
+    },
+    {
+      "name": "devpulse",
+      "description": "Open-source GitHub App for mobile repository intelligence, architecture insights and engineering quality for Flutter and React Native.",
+      "language": "JavaScript",
+      "stars": 0,
+      "updated": "2026-12-04T05:51:51Z",
+      "url": "https://github.com/GianSandoval5/devpulse"
+    },
+    {
+      "name": "flutter-historia-a-mano",
+      "description": "Bitácora privada para documentar objetos sentimentales, recuerdos y cuidados con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-12-03T13:50:25Z",
+      "url": "https://github.com/GianSandoval5/flutter-historia-a-mano"
+    },
+    {
       "name": "react-native-pulso-respaldo",
       "description": "Planificador doméstico de respaldo energético con simulacros, React Native Expo y MobileLab SQLite. [mobile-daily]",
       "language": "TypeScript",
@@ -85,7 +109,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-02T15:00:21Z",
+      "updated": "2026-12-03T13:36:29Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -153,20 +177,20 @@
       "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
-      "name": "kids_app",
-      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-10-14T02:31:28Z",
-      "url": "https://github.com/GianSandoval5/kids_app"
-    },
-    {
       "name": "cached_video_preview",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2024-02-14T03:04:44Z",
       "url": "https://github.com/GianSandoval5/cached_video_preview"
+    },
+    {
+      "name": "kids_app",
+      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-10-14T02:31:28Z",
+      "url": "https://github.com/GianSandoval5/kids_app"
     },
     {
       "name": "ClimApp",
@@ -345,20 +369,20 @@
       "url": "https://github.com/GianSandoval5/recetas_app_2025"
     },
     {
-      "name": "alta_cocina",
-      "description": "Experiencia gastronómica en 3D",
-      "language": "HTML",
-      "stars": 1,
-      "updated": "2025-10-18T06:39:13Z",
-      "url": "https://github.com/GianSandoval5/alta_cocina"
-    },
-    {
       "name": "spotify_app",
       "description": "",
       "language": "HTML",
       "stars": 3,
       "updated": "2025-10-02T00:53:03Z",
       "url": "https://github.com/GianSandoval5/spotify_app"
+    },
+    {
+      "name": "alta_cocina",
+      "description": "Experiencia gastronómica en 3D",
+      "language": "HTML",
+      "stars": 1,
+      "updated": "2025-10-18T06:39:13Z",
+      "url": "https://github.com/GianSandoval5/alta_cocina"
     },
     {
       "name": "api_store",
@@ -545,20 +569,20 @@
       "url": "https://github.com/GianSandoval5/screaming-arch"
     },
     {
-      "name": "mundialito",
-      "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-06-07T06:03:46Z",
-      "url": "https://github.com/GianSandoval5/mundialito"
-    },
-    {
       "name": "io-card-platform",
       "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
       "language": "TypeScript",
       "stars": 1,
       "updated": "2026-05-28T16:53:55Z",
       "url": "https://github.com/GianSandoval5/io-card-platform"
+    },
+    {
+      "name": "mundialito",
+      "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-06-07T06:03:46Z",
+      "url": "https://github.com/GianSandoval5/mundialito"
     },
     {
       "name": "communityops-anna-app",
@@ -577,20 +601,20 @@
       "url": "https://github.com/GianSandoval5/Flutter-Supabase-Tasks-Demo"
     },
     {
-      "name": "portafolio_plantilla",
-      "description": "Una plantilla responsive y fácil de editar para el workshop. Funciona en web, Android, iOS y escritorio con una sola base de código.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-07-20T02:30:21Z",
-      "url": "https://github.com/GianSandoval5/portafolio_plantilla"
-    },
-    {
       "name": "curved_sidebar_navigation",
       "description": "A reusable Flutter sidebar with an animated curved opening around the selected destination.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-08-06T18:10:14Z",
       "url": "https://github.com/GianSandoval5/curved_sidebar_navigation"
+    },
+    {
+      "name": "portafolio_plantilla",
+      "description": "Una plantilla responsive y fácil de editar para el workshop. Funciona en web, Android, iOS y escritorio con una sola base de código.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-07-20T02:30:21Z",
+      "url": "https://github.com/GianSandoval5/portafolio_plantilla"
     },
     {
       "name": "animated_route_breadcrumbs",
@@ -601,20 +625,20 @@
       "url": "https://github.com/GianSandoval5/animated_route_breadcrumbs"
     },
     {
-      "name": "MobileLab",
-      "description": "MobileLab is a local-first API sandbox, embedded SQLite backend, device adapter layer, and portable scenario runner for Flutter, React Native, Android, iOS, and Capacitor. Test repeatable API, persistence, failure, and device scenarios without an external backend, cloud account, or Docker.",
-      "language": "Go",
-      "stars": 1,
-      "updated": "2026-08-10T06:24:27Z",
-      "url": "https://github.com/GianSandoval5/MobileLab"
-    },
-    {
       "name": "bank_app",
       "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
       "language": "TypeScript",
       "stars": 15,
       "updated": "2026-08-17T00:45:49Z",
       "url": "https://github.com/GianSandoval5/bank_app"
+    },
+    {
+      "name": "MobileLab",
+      "description": "MobileLab is a local-first API sandbox, embedded SQLite backend, device adapter layer, and portable scenario runner for Flutter, React Native, Android, iOS, and Capacitor. Test repeatable API, persistence, failure, and device scenarios without an external backend, cloud account, or Docker.",
+      "language": "Go",
+      "stars": 1,
+      "updated": "2026-08-10T06:24:27Z",
+      "url": "https://github.com/GianSandoval5/MobileLab"
     },
     {
       "name": "full_day_community_node",
@@ -666,6 +690,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "[go_router] Stop state lookup from revisiting a navigator",
+      "repository": "flutter/packages",
+      "state": "OPEN",
+      "updated": "2026-12-04T12:47:39Z",
+      "url": "https://github.com/flutter/packages/pull/13883"
+    },
     {
       "title": "[material_ui] Fix NavigationRail destination distribution",
       "repository": "flutter/packages",
@@ -950,7 +981,7 @@
     },
     {
       "date": "2025-12-21",
-      "count": 3
+      "count": 2
     },
     {
       "date": "2025-12-22",
@@ -1006,7 +1037,7 @@
     },
     {
       "date": "2026-01-04",
-      "count": 12
+      "count": 11
     },
     {
       "date": "2026-01-05",
@@ -2338,7 +2369,11 @@
     },
     {
       "date": "2026-12-03",
-      "count": 0
+      "count": 44
+    },
+    {
+      "date": "2026-12-04",
+      "count": 10
     }
   ],
   "packages": [
@@ -2380,5 +2415,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-03T13:36:28+00:00"
+  "updated": "2026-12-04T19:47:49+00:00"
 }
