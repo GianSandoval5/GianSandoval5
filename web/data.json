@@ -109,7 +109,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-03T13:36:29Z",
+      "updated": "2026-12-04T19:47:51Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -690,6 +690,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "Reject conflicting Fantom inline snapshot updates before writing source",
+      "repository": "react/react-native",
+      "state": "OPEN",
+      "updated": "2026-12-05T12:47:56Z",
+      "url": "https://github.com/react/react-native/pull/60593"
+    },
     {
       "title": "[go_router] Stop state lookup from revisiting a navigator",
       "repository": "flutter/packages",
@@ -2374,6 +2381,10 @@
     {
       "date": "2026-12-04",
       "count": 10
+    },
+    {
+      "date": "2026-12-05",
+      "count": 1
     }
   ],
   "packages": [
@@ -2415,5 +2426,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-04T19:47:49+00:00"
+  "updated": "2026-12-05T19:24:40+00:00"
 }
