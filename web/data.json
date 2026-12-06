@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "name": "flutter-una-sola-vuelta",
+      "description": "Agrupa mandados compatibles en recorridos claros con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-12-06T13:57:56Z",
+      "url": "https://github.com/GianSandoval5/flutter-una-sola-vuelta"
+    },
+    {
       "name": "react-native-relevo-claro",
       "description": "Relevos estructurados para compartir contexto, preguntas y confirmaciones con React Native y MobileLab SQLite. [mobile-daily]",
       "language": "TypeScript",
@@ -109,7 +117,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-04T19:47:51Z",
+      "updated": "2026-12-05T19:24:41Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -369,20 +377,20 @@
       "url": "https://github.com/GianSandoval5/recetas_app_2025"
     },
     {
-      "name": "spotify_app",
-      "description": "",
-      "language": "HTML",
-      "stars": 3,
-      "updated": "2025-10-02T00:53:03Z",
-      "url": "https://github.com/GianSandoval5/spotify_app"
-    },
-    {
       "name": "alta_cocina",
       "description": "Experiencia gastronómica en 3D",
       "language": "HTML",
       "stars": 1,
       "updated": "2025-10-18T06:39:13Z",
       "url": "https://github.com/GianSandoval5/alta_cocina"
+    },
+    {
+      "name": "spotify_app",
+      "description": "",
+      "language": "HTML",
+      "stars": 3,
+      "updated": "2025-10-02T00:53:03Z",
+      "url": "https://github.com/GianSandoval5/spotify_app"
     },
     {
       "name": "api_store",
@@ -465,20 +473,20 @@
       "url": "https://github.com/GianSandoval5/react-native-sliver"
     },
     {
-      "name": "modal_date_picker",
-      "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
-      "language": "Dart",
-      "stars": 3,
-      "updated": "2026-02-08T18:32:59Z",
-      "url": "https://github.com/GianSandoval5/modal_date_picker"
-    },
-    {
       "name": "restaurant_app",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-02-25T01:57:14Z",
       "url": "https://github.com/GianSandoval5/restaurant_app"
+    },
+    {
+      "name": "modal_date_picker",
+      "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2026-02-08T18:32:59Z",
+      "url": "https://github.com/GianSandoval5/modal_date_picker"
     },
     {
       "name": "screaming_architecture",
@@ -569,20 +577,20 @@
       "url": "https://github.com/GianSandoval5/screaming-arch"
     },
     {
-      "name": "io-card-platform",
-      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
-      "language": "TypeScript",
-      "stars": 1,
-      "updated": "2026-05-28T16:53:55Z",
-      "url": "https://github.com/GianSandoval5/io-card-platform"
-    },
-    {
       "name": "mundialito",
       "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-06-07T06:03:46Z",
       "url": "https://github.com/GianSandoval5/mundialito"
+    },
+    {
+      "name": "io-card-platform",
+      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-28T16:53:55Z",
+      "url": "https://github.com/GianSandoval5/io-card-platform"
     },
     {
       "name": "communityops-anna-app",
@@ -694,7 +702,7 @@
       "title": "Reject conflicting Fantom inline snapshot updates before writing source",
       "repository": "react/react-native",
       "state": "OPEN",
-      "updated": "2026-12-05T12:47:56Z",
+      "updated": "2026-12-06T12:38:49Z",
       "url": "https://github.com/react/react-native/pull/60593"
     },
     {
@@ -903,34 +911,6 @@
   ],
   "days": [
     {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
-    {
       "date": "2025-12-07",
       "count": 0
     },
@@ -1068,7 +1048,7 @@
     },
     {
       "date": "2026-01-10",
-      "count": 9
+      "count": 8
     },
     {
       "date": "2026-01-11",
@@ -2385,6 +2365,10 @@
     {
       "date": "2026-12-05",
       "count": 1
+    },
+    {
+      "date": "2026-12-06",
+      "count": 2
     }
   ],
   "packages": [
@@ -2426,5 +2410,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-05T19:24:40+00:00"
+  "updated": "2026-12-06T19:24:13+00:00"
 }
