@@ -1,34 +1,10 @@
 {
   "projects": [
     {
-      "name": "flutter-primero-se-usa",
-      "description": "Prioriza alimentos y crea planes de aprovechamiento manuales con Flutter y MobileLab SQLite. [mobile-daily]",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-12-07T14:24:24Z",
-      "url": "https://github.com/GianSandoval5/flutter-primero-se-usa"
-    },
-    {
-      "name": "flutter-una-sola-vuelta",
-      "description": "Agrupa mandados compatibles en recorridos claros con Flutter y MobileLab SQLite. [mobile-daily]",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-12-06T13:57:56Z",
-      "url": "https://github.com/GianSandoval5/flutter-una-sola-vuelta"
-    },
-    {
-      "name": "react-native-relevo-claro",
-      "description": "Relevos estructurados para compartir contexto, preguntas y confirmaciones con React Native y MobileLab SQLite. [mobile-daily]",
-      "language": "TypeScript",
-      "stars": 0,
-      "updated": "2026-12-04T13:58:40Z",
-      "url": "https://github.com/GianSandoval5/react-native-relevo-claro"
-    },
-    {
       "name": "devpulse",
       "description": "Open-source GitHub App for mobile repository intelligence, architecture insights and engineering quality for Flutter and React Native.",
       "language": "JavaScript",
-      "stars": 0,
+      "stars": 1,
       "updated": "2026-12-04T05:51:51Z",
       "url": "https://github.com/GianSandoval5/devpulse"
     },
@@ -36,9 +12,41 @@
       "name": "flutter-historia-a-mano",
       "description": "Bitácora privada para documentar objetos sentimentales, recuerdos y cuidados con Flutter y MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "updated": "2026-12-03T13:50:25Z",
       "url": "https://github.com/GianSandoval5/flutter-historia-a-mano"
+    },
+    {
+      "name": "react-native-relevo-claro",
+      "description": "Relevos estructurados para compartir contexto, preguntas y confirmaciones con React Native y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-12-04T13:58:40Z",
+      "url": "https://github.com/GianSandoval5/react-native-relevo-claro"
+    },
+    {
+      "name": "flutter-una-sola-vuelta",
+      "description": "Agrupa mandados compatibles en recorridos claros con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-12-06T13:57:56Z",
+      "url": "https://github.com/GianSandoval5/flutter-una-sola-vuelta"
+    },
+    {
+      "name": "flutter-primero-se-usa",
+      "description": "Prioriza alimentos y crea planes de aprovechamiento manuales con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-12-07T14:24:24Z",
+      "url": "https://github.com/GianSandoval5/flutter-primero-se-usa"
+    },
+    {
+      "name": "react-native-garantia-a-mano",
+      "description": "Prepara evidencia y registra contactos de reclamos de garantía con React Native, Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-12-08T13:47:04Z",
+      "url": "https://github.com/GianSandoval5/react-native-garantia-a-mano"
     },
     {
       "name": "react-native-pulso-respaldo",
@@ -125,7 +133,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-06T19:24:14Z",
+      "updated": "2026-12-08T00:37:10Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -177,20 +185,20 @@
       "url": "https://github.com/GianSandoval5/onboardPageView"
     },
     {
-      "name": "widget_TabBar",
-      "description": "Widget TabBar Flutter",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-02-11T16:47:04Z",
-      "url": "https://github.com/GianSandoval5/widget_TabBar"
-    },
-    {
       "name": "splashscreen5",
       "description": "",
       "language": "C++",
       "stars": 1,
       "updated": "2023-07-09T00:28:25Z",
       "url": "https://github.com/GianSandoval5/splashscreen5"
+    },
+    {
+      "name": "widget_TabBar",
+      "description": "Widget TabBar Flutter",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-02-11T16:47:04Z",
+      "url": "https://github.com/GianSandoval5/widget_TabBar"
     },
     {
       "name": "kids_app",
@@ -297,20 +305,20 @@
       "url": "https://github.com/GianSandoval5/calculadora_cientifica"
     },
     {
-      "name": "share_image_whatsapp",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2025-07-02T15:46:08Z",
-      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
-    },
-    {
       "name": "flimer_plus",
       "description": "",
       "language": "C++",
       "stars": 1,
       "updated": "2025-07-02T07:28:40Z",
       "url": "https://github.com/GianSandoval5/flimer_plus"
+    },
+    {
+      "name": "share_image_whatsapp",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-02T15:46:08Z",
+      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
     },
     {
       "name": "notas_app",
@@ -585,20 +593,20 @@
       "url": "https://github.com/GianSandoval5/screaming-arch"
     },
     {
-      "name": "mundialito",
-      "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-06-07T06:03:46Z",
-      "url": "https://github.com/GianSandoval5/mundialito"
-    },
-    {
       "name": "io-card-platform",
       "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
       "language": "TypeScript",
       "stars": 1,
       "updated": "2026-05-28T16:53:55Z",
       "url": "https://github.com/GianSandoval5/io-card-platform"
+    },
+    {
+      "name": "mundialito",
+      "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-06-07T06:03:46Z",
+      "url": "https://github.com/GianSandoval5/mundialito"
     },
     {
       "name": "communityops-anna-app",
@@ -706,6 +714,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "fix(inappmessaging): release image targets after cancellation",
+      "repository": "firebase/firebase-android-sdk",
+      "state": "OPEN",
+      "updated": "2026-12-08T12:52:23Z",
+      "url": "https://github.com/firebase/firebase-android-sdk/pull/8913"
+    },
     {
       "title": "Ignore Fantom build and inherited paths in Jest module discovery",
       "repository": "react/react-native",
@@ -2391,7 +2406,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 0
+      "count": 4
     }
   ],
   "packages": [
@@ -2433,5 +2448,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-08T00:37:09+00:00"
+  "updated": "2026-12-08T22:29:38+00:00"
 }
