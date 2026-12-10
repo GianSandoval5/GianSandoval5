@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "name": "bank_app",
+      "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
+      "language": "TypeScript",
+      "stars": 16,
+      "updated": "2026-08-17T00:45:49Z",
+      "url": "https://github.com/GianSandoval5/bank_app"
+    },
+    {
       "name": "devpulse",
       "description": "Open-source GitHub App for mobile repository intelligence, architecture insights and engineering quality for Flutter and React Native.",
       "language": "JavaScript",
@@ -133,7 +141,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-08T00:37:10Z",
+      "updated": "2026-12-08T22:29:39Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -185,14 +193,6 @@
       "url": "https://github.com/GianSandoval5/onboardPageView"
     },
     {
-      "name": "splashscreen5",
-      "description": "",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-07-09T00:28:25Z",
-      "url": "https://github.com/GianSandoval5/splashscreen5"
-    },
-    {
       "name": "widget_TabBar",
       "description": "Widget TabBar Flutter",
       "language": "C++",
@@ -201,12 +201,12 @@
       "url": "https://github.com/GianSandoval5/widget_TabBar"
     },
     {
-      "name": "kids_app",
-      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
+      "name": "splashscreen5",
+      "description": "",
       "language": "C++",
       "stars": 1,
-      "updated": "2023-10-14T02:31:28Z",
-      "url": "https://github.com/GianSandoval5/kids_app"
+      "updated": "2023-07-09T00:28:25Z",
+      "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
       "name": "cached_video_preview",
@@ -215,6 +215,14 @@
       "stars": 1,
       "updated": "2024-02-14T03:04:44Z",
       "url": "https://github.com/GianSandoval5/cached_video_preview"
+    },
+    {
+      "name": "kids_app",
+      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-10-14T02:31:28Z",
+      "url": "https://github.com/GianSandoval5/kids_app"
     },
     {
       "name": "ClimApp",
@@ -305,20 +313,20 @@
       "url": "https://github.com/GianSandoval5/calculadora_cientifica"
     },
     {
-      "name": "flimer_plus",
-      "description": "",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2025-07-02T07:28:40Z",
-      "url": "https://github.com/GianSandoval5/flimer_plus"
-    },
-    {
       "name": "share_image_whatsapp",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2025-07-02T15:46:08Z",
       "url": "https://github.com/GianSandoval5/share_image_whatsapp"
+    },
+    {
+      "name": "flimer_plus",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-07-02T07:28:40Z",
+      "url": "https://github.com/GianSandoval5/flimer_plus"
     },
     {
       "name": "notas_app",
@@ -417,20 +425,20 @@
       "url": "https://github.com/GianSandoval5/api_store"
     },
     {
-      "name": "crypto_app",
-      "description": "Una aplicación Flutter moderna para rastrear precios de criptomonedas en tiempo real usando la API de Ninjas.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2025-11-11T20:05:21Z",
-      "url": "https://github.com/GianSandoval5/crypto_app"
-    },
-    {
       "name": "recipes_app_react_native",
       "description": "Una aplicación móvil y web moderna para descubrir recetas de cocina increíbles de todo el mundo, construida con React Native, Expo y TypeScript.",
       "language": "TypeScript",
       "stars": 1,
       "updated": "2025-11-10T17:06:45Z",
       "url": "https://github.com/GianSandoval5/recipes_app_react_native"
+    },
+    {
+      "name": "crypto_app",
+      "description": "Una aplicación Flutter moderna para rastrear precios de criptomonedas en tiempo real usando la API de Ninjas.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-11-11T20:05:21Z",
+      "url": "https://github.com/GianSandoval5/crypto_app"
     },
     {
       "name": "nutricion_app",
@@ -489,20 +497,20 @@
       "url": "https://github.com/GianSandoval5/react-native-sliver"
     },
     {
-      "name": "modal_date_picker",
-      "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
-      "language": "Dart",
-      "stars": 3,
-      "updated": "2026-02-08T18:32:59Z",
-      "url": "https://github.com/GianSandoval5/modal_date_picker"
-    },
-    {
       "name": "restaurant_app",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-02-25T01:57:14Z",
       "url": "https://github.com/GianSandoval5/restaurant_app"
+    },
+    {
+      "name": "modal_date_picker",
+      "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2026-02-08T18:32:59Z",
+      "url": "https://github.com/GianSandoval5/modal_date_picker"
     },
     {
       "name": "screaming_architecture",
@@ -649,14 +657,6 @@
       "url": "https://github.com/GianSandoval5/animated_route_breadcrumbs"
     },
     {
-      "name": "bank_app",
-      "description": "BankApp es una aplicación bancaria de referencia para Android e iOS. El proyecto demuestra cómo organizar autenticación, cuentas, tarjetas y movimientos con límites claros entre presentación, dominio y acceso a datos.",
-      "language": "TypeScript",
-      "stars": 15,
-      "updated": "2026-08-17T00:45:49Z",
-      "url": "https://github.com/GianSandoval5/bank_app"
-    },
-    {
       "name": "MobileLab",
       "description": "MobileLab is a local-first API sandbox, embedded SQLite backend, device adapter layer, and portable scenario runner for Flutter, React Native, Android, iOS, and Capacitor. Test repeatable API, persistence, failure, and device scenarios without an external backend, cloud account, or Docker.",
       "language": "Go",
@@ -714,6 +714,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "fix(transport): avoid retaining job services during pending uploads",
+      "repository": "firebase/firebase-android-sdk",
+      "state": "OPEN",
+      "updated": "2026-12-09T12:44:08Z",
+      "url": "https://github.com/firebase/firebase-android-sdk/pull/8920"
+    },
     {
       "title": "fix(inappmessaging): release image targets after cancellation",
       "repository": "firebase/firebase-android-sdk",
@@ -2407,6 +2414,14 @@
     {
       "date": "2026-12-08",
       "count": 4
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1
+    },
+    {
+      "date": "2026-12-10",
+      "count": 0
     }
   ],
   "packages": [
@@ -2448,5 +2463,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-08T22:29:38+00:00"
+  "updated": "2026-12-10T01:35:43+00:00"
 }
