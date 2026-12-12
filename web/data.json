@@ -4,9 +4,17 @@
       "name": "flutter-sin-luz-con-plan",
       "description": "Organiza recursos y planes domésticos para cortes de energía con Flutter y MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
-      "stars": 0,
+      "stars": 1,
       "updated": "2026-12-10T14:09:34Z",
       "url": "https://github.com/GianSandoval5/flutter-sin-luz-con-plan"
+    },
+    {
+      "name": "flutter-compra-con-pausa",
+      "description": "Decide compras no esenciales con una pausa guiada, Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-12-11T13:42:10Z",
+      "url": "https://github.com/GianSandoval5/flutter-compra-con-pausa"
     },
     {
       "name": "bank_app",
@@ -149,7 +157,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-10T01:35:45Z",
+      "updated": "2026-12-11T04:31:10Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -217,20 +225,20 @@
       "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
-      "name": "kids_app",
-      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-10-14T02:31:28Z",
-      "url": "https://github.com/GianSandoval5/kids_app"
-    },
-    {
       "name": "cached_video_preview",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2024-02-14T03:04:44Z",
       "url": "https://github.com/GianSandoval5/cached_video_preview"
+    },
+    {
+      "name": "kids_app",
+      "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-10-14T02:31:28Z",
+      "url": "https://github.com/GianSandoval5/kids_app"
     },
     {
       "name": "ClimApp",
@@ -722,6 +730,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "fix(perf): stop one-shot gauge collection after session collection ends",
+      "repository": "firebase/firebase-android-sdk",
+      "state": "OPEN",
+      "updated": "2026-12-11T12:43:31Z",
+      "url": "https://github.com/firebase/firebase-android-sdk/pull/8928"
+    },
     {
       "title": "[material_ui] Apply helper text style to custom helper widgets",
       "repository": "flutter/packages",
@@ -2440,6 +2455,10 @@
     },
     {
       "date": "2026-12-11",
+      "count": 3
+    },
+    {
+      "date": "2026-12-12",
       "count": 0
     }
   ],
@@ -2482,5 +2501,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-11T04:31:09+00:00"
+  "updated": "2026-12-12T04:21:20+00:00"
 }
