@@ -1,6 +1,22 @@
 {
   "projects": [
     {
+      "name": "tapo-control-flutter",
+      "description": "",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-12-13T03:02:14Z",
+      "url": "https://github.com/GianSandoval5/tapo-control-flutter"
+    },
+    {
+      "name": "react-native-mudanza-en-orden",
+      "description": "Organiza cajas, objetos frágiles y tareas de mudanza con Expo y MobileLab SQLite. [mobile-daily]",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-12-12T13:57:51Z",
+      "url": "https://github.com/GianSandoval5/react-native-mudanza-en-orden"
+    },
+    {
       "name": "flutter-sin-luz-con-plan",
       "description": "Organiza recursos y planes domésticos para cortes de energía con Flutter y MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
@@ -157,7 +173,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-11T04:31:10Z",
+      "updated": "2026-12-12T04:21:21Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -417,20 +433,20 @@
       "url": "https://github.com/GianSandoval5/recetas_app_2025"
     },
     {
-      "name": "alta_cocina",
-      "description": "Experiencia gastronómica en 3D",
-      "language": "HTML",
-      "stars": 1,
-      "updated": "2025-10-18T06:39:13Z",
-      "url": "https://github.com/GianSandoval5/alta_cocina"
-    },
-    {
       "name": "spotify_app",
       "description": "",
       "language": "HTML",
       "stars": 3,
       "updated": "2025-10-02T00:53:03Z",
       "url": "https://github.com/GianSandoval5/spotify_app"
+    },
+    {
+      "name": "alta_cocina",
+      "description": "Experiencia gastronómica en 3D",
+      "language": "HTML",
+      "stars": 1,
+      "updated": "2025-10-18T06:39:13Z",
+      "url": "https://github.com/GianSandoval5/alta_cocina"
     },
     {
       "name": "api_store",
@@ -505,14 +521,6 @@
       "url": "https://github.com/GianSandoval5/react-native-custom-keyboard-pro"
     },
     {
-      "name": "react-native-sliver",
-      "description": "Sliver-based scroll composition for React Native (inspired by Flutter)",
-      "language": "TypeScript",
-      "stars": 2,
-      "updated": "2026-01-10T06:07:25Z",
-      "url": "https://github.com/GianSandoval5/react-native-sliver"
-    },
-    {
       "name": "restaurant_app",
       "description": "",
       "language": "Dart",
@@ -527,6 +535,14 @@
       "stars": 3,
       "updated": "2026-02-08T18:32:59Z",
       "url": "https://github.com/GianSandoval5/modal_date_picker"
+    },
+    {
+      "name": "react-native-sliver",
+      "description": "Sliver-based scroll composition for React Native (inspired by Flutter)",
+      "language": "TypeScript",
+      "stars": 2,
+      "updated": "2026-01-10T06:07:25Z",
+      "url": "https://github.com/GianSandoval5/react-native-sliver"
     },
     {
       "name": "screaming_architecture",
@@ -681,20 +697,20 @@
       "url": "https://github.com/GianSandoval5/MobileLab"
     },
     {
-      "name": "full_day_community_node",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-10-09T13:25:12Z",
-      "url": "https://github.com/GianSandoval5/full_day_community_node"
-    },
-    {
       "name": "full_day_community_hub",
       "description": "Community Wall en tiempo real para el workshop **Flutter + Firebase**.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-10-09T13:11:04Z",
       "url": "https://github.com/GianSandoval5/full_day_community_hub"
+    },
+    {
+      "name": "full_day_community_node",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-10-09T13:25:12Z",
+      "url": "https://github.com/GianSandoval5/full_day_community_node"
     },
     {
       "name": "flutter-pocket-tasks",
@@ -730,6 +746,13 @@
     }
   ],
   "pull_requests": [
+    {
+      "title": "fix(messaging): check auto-init registration on the initialization executor",
+      "repository": "firebase/firebase-android-sdk",
+      "state": "OPEN",
+      "updated": "2026-12-12T13:01:09Z",
+      "url": "https://github.com/firebase/firebase-android-sdk/pull/8931"
+    },
     {
       "title": "fix(perf): stop one-shot gauge collection after session collection ends",
       "repository": "firebase/firebase-android-sdk",
@@ -977,34 +1000,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1299,7 +1294,7 @@
     },
     {
       "date": "2026-02-25",
-      "count": 1
+      "count": 0
     },
     {
       "date": "2026-02-26",
@@ -2455,10 +2450,14 @@
     },
     {
       "date": "2026-12-11",
-      "count": 3
+      "count": 21
     },
     {
       "date": "2026-12-12",
+      "count": 331
+    },
+    {
+      "date": "2026-12-13",
       "count": 0
     }
   ],
@@ -2501,5 +2500,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-12T04:21:20+00:00"
+  "updated": "2026-12-13T03:02:49+00:00"
 }
