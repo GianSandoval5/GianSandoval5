@@ -1,14 +1,6 @@
 {
   "projects": [
     {
-      "name": "tapo-control-flutter",
-      "description": "",
-      "language": "Dart",
-      "stars": 0,
-      "updated": "2026-12-13T03:02:14Z",
-      "url": "https://github.com/GianSandoval5/tapo-control-flutter"
-    },
-    {
       "name": "react-native-mudanza-en-orden",
       "description": "Organiza cajas, objetos frágiles y tareas de mudanza con Expo y MobileLab SQLite. [mobile-daily]",
       "language": "TypeScript",
@@ -173,7 +165,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-12T04:21:21Z",
+      "updated": "2026-12-13T03:02:50Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -225,20 +217,20 @@
       "url": "https://github.com/GianSandoval5/onboardPageView"
     },
     {
-      "name": "widget_TabBar",
-      "description": "Widget TabBar Flutter",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-02-11T16:47:04Z",
-      "url": "https://github.com/GianSandoval5/widget_TabBar"
-    },
-    {
       "name": "splashscreen5",
       "description": "",
       "language": "C++",
       "stars": 1,
       "updated": "2023-07-09T00:28:25Z",
       "url": "https://github.com/GianSandoval5/splashscreen5"
+    },
+    {
+      "name": "widget_TabBar",
+      "description": "Widget TabBar Flutter",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-02-11T16:47:04Z",
+      "url": "https://github.com/GianSandoval5/widget_TabBar"
     },
     {
       "name": "cached_video_preview",
@@ -345,20 +337,20 @@
       "url": "https://github.com/GianSandoval5/calculadora_cientifica"
     },
     {
-      "name": "share_image_whatsapp",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2025-07-02T15:46:08Z",
-      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
-    },
-    {
       "name": "flimer_plus",
       "description": "",
       "language": "C++",
       "stars": 1,
       "updated": "2025-07-02T07:28:40Z",
       "url": "https://github.com/GianSandoval5/flimer_plus"
+    },
+    {
+      "name": "share_image_whatsapp",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-02T15:46:08Z",
+      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
     },
     {
       "name": "notas_app",
@@ -2450,14 +2442,18 @@
     },
     {
       "date": "2026-12-11",
-      "count": 21
+      "count": 3
     },
     {
       "date": "2026-12-12",
-      "count": 331
+      "count": 3
     },
     {
       "date": "2026-12-13",
+      "count": 0
+    },
+    {
+      "date": "2026-12-14",
       "count": 0
     }
   ],
@@ -2500,5 +2496,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-13T03:02:49+00:00"
+  "updated": "2026-12-14T02:33:54+00:00"
 }
