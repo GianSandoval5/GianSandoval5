@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "name": "flutter-mesa-compartida",
+      "description": "Coordina platos, porciones y llegadas para reuniones compartidas con Flutter y MobileLab SQLite. [mobile-daily]",
+      "language": "Dart",
+      "stars": 0,
+      "updated": "2026-12-14T13:28:06Z",
+      "url": "https://github.com/GianSandoval5/flutter-mesa-compartida"
+    },
+    {
       "name": "react-native-mudanza-en-orden",
       "description": "Organiza cajas, objetos frágiles y tareas de mudanza con Expo y MobileLab SQLite. [mobile-daily]",
       "language": "TypeScript",
@@ -165,7 +173,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-13T03:02:50Z",
+      "updated": "2026-12-14T02:33:55Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -217,20 +225,20 @@
       "url": "https://github.com/GianSandoval5/onboardPageView"
     },
     {
-      "name": "splashscreen5",
-      "description": "",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2023-07-09T00:28:25Z",
-      "url": "https://github.com/GianSandoval5/splashscreen5"
-    },
-    {
       "name": "widget_TabBar",
       "description": "Widget TabBar Flutter",
       "language": "C++",
       "stars": 1,
       "updated": "2023-02-11T16:47:04Z",
       "url": "https://github.com/GianSandoval5/widget_TabBar"
+    },
+    {
+      "name": "splashscreen5",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2023-07-09T00:28:25Z",
+      "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
       "name": "cached_video_preview",
@@ -337,20 +345,20 @@
       "url": "https://github.com/GianSandoval5/calculadora_cientifica"
     },
     {
-      "name": "flimer_plus",
-      "description": "",
-      "language": "C++",
-      "stars": 1,
-      "updated": "2025-07-02T07:28:40Z",
-      "url": "https://github.com/GianSandoval5/flimer_plus"
-    },
-    {
       "name": "share_image_whatsapp",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2025-07-02T15:46:08Z",
       "url": "https://github.com/GianSandoval5/share_image_whatsapp"
+    },
+    {
+      "name": "flimer_plus",
+      "description": "",
+      "language": "C++",
+      "stars": 1,
+      "updated": "2025-07-02T07:28:40Z",
+      "url": "https://github.com/GianSandoval5/flimer_plus"
     },
     {
       "name": "notas_app",
@@ -2454,6 +2462,10 @@
     },
     {
       "date": "2026-12-14",
+      "count": 2
+    },
+    {
+      "date": "2026-12-15",
       "count": 0
     }
   ],
@@ -2496,5 +2508,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-14T02:33:54+00:00"
+  "updated": "2026-12-15T08:47:25+00:00"
 }
