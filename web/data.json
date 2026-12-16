@@ -1,6 +1,22 @@
 {
   "projects": [
     {
+      "name": "primal-tribe-origins",
+      "description": "3D prehistoric civilization simulator featuring autonomous villagers, survival, construction, hunting, family generations, tribal leadership and evolution.",
+      "language": "TypeScript",
+      "stars": 0,
+      "updated": "2026-12-16T05:02:59Z",
+      "url": "https://github.com/GianSandoval5/primal-tribe-origins"
+    },
+    {
+      "name": "mototaxi-rush-3d",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "updated": "2026-12-15T19:21:37Z",
+      "url": "https://github.com/GianSandoval5/mototaxi-rush-3d"
+    },
+    {
       "name": "flutter-mesa-compartida",
       "description": "Coordina platos, porciones y llegadas para reuniones compartidas con Flutter y MobileLab SQLite. [mobile-daily]",
       "language": "Dart",
@@ -173,7 +189,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-14T02:33:55Z",
+      "updated": "2026-12-15T08:47:27Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -241,20 +257,20 @@
       "url": "https://github.com/GianSandoval5/splashscreen5"
     },
     {
-      "name": "cached_video_preview",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2024-02-14T03:04:44Z",
-      "url": "https://github.com/GianSandoval5/cached_video_preview"
-    },
-    {
       "name": "kids_app",
       "description": "Aplicación diseñada para niños con interfaz colorida, que trae información de animales.",
       "language": "C++",
       "stars": 1,
       "updated": "2023-10-14T02:31:28Z",
       "url": "https://github.com/GianSandoval5/kids_app"
+    },
+    {
+      "name": "cached_video_preview",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2024-02-14T03:04:44Z",
+      "url": "https://github.com/GianSandoval5/cached_video_preview"
     },
     {
       "name": "ClimApp",
@@ -345,20 +361,20 @@
       "url": "https://github.com/GianSandoval5/calculadora_cientifica"
     },
     {
-      "name": "share_image_whatsapp",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2025-07-02T15:46:08Z",
-      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
-    },
-    {
       "name": "flimer_plus",
       "description": "",
       "language": "C++",
       "stars": 1,
       "updated": "2025-07-02T07:28:40Z",
       "url": "https://github.com/GianSandoval5/flimer_plus"
+    },
+    {
+      "name": "share_image_whatsapp",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2025-07-02T15:46:08Z",
+      "url": "https://github.com/GianSandoval5/share_image_whatsapp"
     },
     {
       "name": "notas_app",
@@ -521,20 +537,20 @@
       "url": "https://github.com/GianSandoval5/react-native-custom-keyboard-pro"
     },
     {
-      "name": "restaurant_app",
-      "description": "",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-02-25T01:57:14Z",
-      "url": "https://github.com/GianSandoval5/restaurant_app"
-    },
-    {
       "name": "modal_date_picker",
       "description": "A modal-based date picker for Flutter that provides an intuitive and customizable way to select dates. Designed for seamless integration on Android, iOS, and Web. 🎉",
       "language": "Dart",
       "stars": 3,
       "updated": "2026-02-08T18:32:59Z",
       "url": "https://github.com/GianSandoval5/modal_date_picker"
+    },
+    {
+      "name": "restaurant_app",
+      "description": "",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-02-25T01:57:14Z",
+      "url": "https://github.com/GianSandoval5/restaurant_app"
     },
     {
       "name": "react-native-sliver",
@@ -633,20 +649,20 @@
       "url": "https://github.com/GianSandoval5/screaming-arch"
     },
     {
-      "name": "io-card-platform",
-      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
-      "language": "TypeScript",
-      "stars": 1,
-      "updated": "2026-05-28T16:53:55Z",
-      "url": "https://github.com/GianSandoval5/io-card-platform"
-    },
-    {
       "name": "mundialito",
       "description": "App Flutter en espanol e ingles para seguir el Mundial: calendario, resultados, partidos en vivo, minuto a minuto, grupos e historicos. El foco por defecto es el Mundial 2026, con temporadas historicas disponibles desde el selector.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-06-07T06:03:46Z",
       "url": "https://github.com/GianSandoval5/mundialito"
+    },
+    {
+      "name": "io-card-platform",
+      "description": "Backend event-driven para el reto tecnico de emision de tarjetas de IO. La solucion usa dos servicios NestJS desacoplados por Kafka: `card-issuer` recibe la solicitud HTTP y publica el evento pendiente; `card-processor` consume el evento, simula la emision y publica exito o DLQ.",
+      "language": "TypeScript",
+      "stars": 1,
+      "updated": "2026-05-28T16:53:55Z",
+      "url": "https://github.com/GianSandoval5/io-card-platform"
     },
     {
       "name": "communityops-anna-app",
@@ -665,20 +681,20 @@
       "url": "https://github.com/GianSandoval5/Flutter-Supabase-Tasks-Demo"
     },
     {
-      "name": "curved_sidebar_navigation",
-      "description": "A reusable Flutter sidebar with an animated curved opening around the selected destination.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-08-06T18:10:14Z",
-      "url": "https://github.com/GianSandoval5/curved_sidebar_navigation"
-    },
-    {
       "name": "portafolio_plantilla",
       "description": "Una plantilla responsive y fácil de editar para el workshop. Funciona en web, Android, iOS y escritorio con una sola base de código.",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-07-20T02:30:21Z",
       "url": "https://github.com/GianSandoval5/portafolio_plantilla"
+    },
+    {
+      "name": "curved_sidebar_navigation",
+      "description": "A reusable Flutter sidebar with an animated curved opening around the selected destination.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-08-06T18:10:14Z",
+      "url": "https://github.com/GianSandoval5/curved_sidebar_navigation"
     },
     {
       "name": "animated_route_breadcrumbs",
@@ -697,20 +713,20 @@
       "url": "https://github.com/GianSandoval5/MobileLab"
     },
     {
-      "name": "full_day_community_hub",
-      "description": "Community Wall en tiempo real para el workshop **Flutter + Firebase**.",
-      "language": "Dart",
-      "stars": 1,
-      "updated": "2026-10-09T13:11:04Z",
-      "url": "https://github.com/GianSandoval5/full_day_community_hub"
-    },
-    {
       "name": "full_day_community_node",
       "description": "",
       "language": "Dart",
       "stars": 1,
       "updated": "2026-10-09T13:25:12Z",
       "url": "https://github.com/GianSandoval5/full_day_community_node"
+    },
+    {
+      "name": "full_day_community_hub",
+      "description": "Community Wall en tiempo real para el workshop **Flutter + Firebase**.",
+      "language": "Dart",
+      "stars": 1,
+      "updated": "2026-10-09T13:11:04Z",
+      "url": "https://github.com/GianSandoval5/full_day_community_hub"
     },
     {
       "name": "flutter-pocket-tasks",
@@ -2466,7 +2482,11 @@
     },
     {
       "date": "2026-12-15",
-      "count": 0
+      "count": 416
+    },
+    {
+      "date": "2026-12-16",
+      "count": 9
     }
   ],
   "packages": [
@@ -2508,5 +2528,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-15T08:47:25+00:00"
+  "updated": "2026-12-16T05:06:14+00:00"
 }
