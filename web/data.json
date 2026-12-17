@@ -5,7 +5,7 @@
       "description": "3D prehistoric civilization simulator featuring autonomous villagers, survival, construction, hunting, family generations, tribal leadership and evolution.",
       "language": "TypeScript",
       "stars": 0,
-      "updated": "2026-12-16T20:06:09Z",
+      "updated": "2026-12-17T05:38:41Z",
       "url": "https://github.com/GianSandoval5/primal-tribe-origins"
     },
     {
@@ -189,7 +189,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-16T05:06:15Z",
+      "updated": "2026-12-16T20:21:35Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -2486,7 +2486,11 @@
     },
     {
       "date": "2026-12-16",
-      "count": 49
+      "count": 137
+    },
+    {
+      "date": "2026-12-17",
+      "count": 7
     }
   ],
   "packages": [
@@ -2528,5 +2532,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-16T20:21:34+00:00"
+  "updated": "2026-12-17T17:15:43+00:00"
 }
