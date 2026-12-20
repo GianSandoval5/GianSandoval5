@@ -1,6 +1,14 @@
 {
   "projects": [
     {
+      "name": "screaming_architecture",
+      "description": "Screaming Architecture es un package de Dart/Flutter que te ayuda a estructurar tu proyecto siguiendo el patrón de Arquitectura que Grita (Screaming Architecture), donde la estructura de carpetas comunica claramente el dominio de negocio y las características de tu aplicación.",
+      "language": "Dart",
+      "stars": 3,
+      "updated": "2026-03-30T17:09:14Z",
+      "url": "https://github.com/GianSandoval5/screaming_architecture"
+    },
+    {
       "name": "primal-tribe-origins",
       "description": "3D prehistoric civilization simulator featuring autonomous villagers, survival, construction, hunting, family generations, tribal leadership and evolution.",
       "language": "TypeScript",
@@ -189,7 +197,7 @@
       "description": "",
       "language": "Python",
       "stars": 2,
-      "updated": "2026-12-18T16:51:04Z",
+      "updated": "2026-12-19T15:57:35Z",
       "url": "https://github.com/GianSandoval5/GianSandoval5"
     },
     {
@@ -559,14 +567,6 @@
       "stars": 2,
       "updated": "2026-01-10T06:07:25Z",
       "url": "https://github.com/GianSandoval5/react-native-sliver"
-    },
-    {
-      "name": "screaming_architecture",
-      "description": "Screaming Architecture es un package de Dart/Flutter que te ayuda a estructurar tu proyecto siguiendo el patrón de Arquitectura que Grita (Screaming Architecture), donde la estructura de carpetas comunica claramente el dominio de negocio y las características de tu aplicación.",
-      "language": "Dart",
-      "stars": 2,
-      "updated": "2026-03-30T17:09:14Z",
-      "url": "https://github.com/GianSandoval5/screaming_architecture"
     },
     {
       "name": "Sprint_Board",
@@ -1016,34 +1016,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 0
-    },
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 0
-    },
-    {
-      "date": "2025-12-19",
-      "count": 0
-    },
-    {
-      "date": "2025-12-20",
-      "count": 3
-    },
     {
       "date": "2025-12-21",
       "count": 2
@@ -2499,6 +2471,10 @@
     {
       "date": "2026-12-19",
       "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ],
   "packages": [
@@ -2540,5 +2516,5 @@
     }
   ],
   "unavailable_sources": [],
-  "updated": "2026-12-19T15:57:34+00:00"
+  "updated": "2026-12-20T16:14:48+00:00"
 }
